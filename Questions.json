@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "s": 1,
+    "q": "Why is jacket cooling water kept at 80-85°C in a 2-stroke main engine?",
+    "a": "To prevent cold corrosion (sulfuric acid condensation on liner walls) and reduce thermal stress."
+  },
+  {
+    "s": 2,
+    "q": "What are the 4 conditions for paralleling alternators?",
+    "a": "Equal voltage, equal frequency, same phase sequence, and in-phase (synchroscope at 12 o'clock)."
+  },
+  {
+    "s": 3,
+    "q": "What checks are carried out on rudder and propeller in dry dock?"
+  },
+  {
+    "s": 4,
+    "q": "What happens when the 15 ppm bilge alarm triggers on an OWS?",
+    "a": "3-way valve diverts discharge back to bilge/sludge tank, alarm sounds, and event is logged."
+  }
+]

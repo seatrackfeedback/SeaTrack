@@ -1,1 +1,518 @@
-[]
+[
+  {
+    "s": 4,
+    "q": "How do you measure rudder bearing clearance?"
+  },
+  {
+    "s": 4,
+    "q": "How do you measure propeller clearance, and what happens if the clearance exceeds limits?"
+  },
+  {
+    "s": 4,
+    "q": "How do you measure main engine thrust bearing clearance?"
+  },
+  {
+    "s": 4,
+    "q": "How do you measure auxiliary engine axial bearing clearance?"
+  },
+  {
+    "s": 4,
+    "q": "What are the different types of welding used onboard?"
+  },
+  {
+    "s": 4,
+    "q": "Which gases are used in gas cutting, and what is the specific working pressure of each gas?"
+  },
+  {
+    "s": 4,
+    "q": "What checks do you carry out on a cylinder liner during overhaul?"
+  },
+  {
+    "s": 4,
+    "q": "Where does maximum wear occur in a cylinder liner: forward-aft or port-starboard, and why?"
+  },
+  {
+    "s": 4,
+    "q": "What is the type of main engine on your last ship, and what does ME-C stand for?"
+  },
+  {
+    "s": 4,
+    "q": "Can a main engine run without a turbocharger, and what precautions are required?"
+  },
+  {
+    "s": 4,
+    "q": "What causes a secondary crankcase explosion, and how is it prevented?"
+  },
+  {
+    "s": 4,
+    "q": "Can a main engine run without a governor?"
+  },
+  {
+    "s": 4,
+    "q": "What are the different types of boiler safety valves?"
+  },
+  {
+    "s": 4,
+    "q": "Where is the thrust bearing located in an auxiliary engine?"
+  },
+  {
+    "s": 1,
+    "q": "What are the differences between balanced, semi-balanced, and unbalanced rudders, and how is a rudder fixed to the hull?"
+  },
+  {
+    "s": 4,
+    "q": "Explain the vapour compression refrigeration cycle."
+  },
+  {
+    "s": 4,
+    "q": "Which refrigerants are used onboard, and what are the desirable properties of a refrigerant?"
+  },
+  {
+    "s": 4,
+    "q": "What is bumping clearance in a reciprocating compressor, and how is it measured and adjusted?"
+  },
+  {
+    "s": 4,
+    "q": "Why are two concentric valve springs provided on cylinder head valves?"
+  },
+  {
+    "s": 4,
+    "q": "What is the function of a Rotocap on an exhaust valve?"
+  },
+  {
+    "s": 4,
+    "q": "What are the common types of welding defects?"
+  },
+  {
+    "s": 4,
+    "q": "What is meant by 2G and 3G welding positions?"
+  },
+  {
+    "s": 4,
+    "q": "What certification is required for a professional welder?"
+  },
+  {
+    "s": 4,
+    "q": "What is propeller drop, and how is it measured?"
+  },
+  {
+    "s": 4,
+    "q": "How do you measure main bearing clearance and bottom-end bearing clearance?"
+  },
+  {
+    "s": 4,
+    "q": "What is the purpose of a thrust bearing, and how is its clearance measured?"
+  },
+  {
+    "s": 4,
+    "q": "How do you take crankshaft deflections, and what do the readings indicate?"
+  },
+  {
+    "s": 4,
+    "q": "What is Mean Effective Pressure (MEP)?"
+  },
+  {
+    "s": 4,
+    "q": "Explain the construction and function of a main engine piston rod stuffing box."
+  },
+  {
+    "s": 4,
+    "q": "When a piston is removed during overhaul, what clearances do you measure?"
+  },
+  {
+    "s": 4,
+    "q": "Explain cavitation in centrifugal pumps and propellers, and how to prevent it."
+  },
+  {
+    "s": 4,
+    "q": "What clearances are measured during the overhaul of a centrifugal pump?"
+  },
+  {
+    "s": 4,
+    "q": "What is the difference between destructive and non-destructive testing (NDT)? Give examples of each."
+  },
+  {
+    "s": 4,
+    "q": "How is a boiler accumulation pressure test carried out?"
+  },
+  {
+    "s": 4,
+    "q": "What is a paring disc in a purifier, and how does it work?"
+  },
+  {
+    "s": 4,
+    "q": "How do you carry out a boiler gauge glass blow-down procedure?"
+  },
+  {
+    "s": 4,
+    "q": "During your watch, an exhaust valve high-temperature alarm sounds. What actions will you take?"
+  },
+  {
+    "s": 4,
+    "q": "What are the causes, indications, and actions for a scavenge fire?"
+  },
+  {
+    "s": 4,
+    "q": "Explain the reversing mechanism and procedure for a 2-stroke marine diesel engine."
+  },
+  {
+    "s": 4,
+    "q": "Explain the procedure for checking and adjusting tappet clearance, why it is provided, and what happens if it is too high or too low."
+  },
+  {
+    "s": 4,
+    "q": "Explain the procedure for overhauling and timing a marine fuel injection pump."
+  },
+  {
+    "s": 4,
+    "q": "What checks do you carry out during a crankcase inspection?"
+  },
+  {
+    "s": 4,
+    "q": "What are the different types of bearings used in a 2-stroke crosshead main engine?"
+  },
+  {
+    "s": 4,
+    "q": "What is crankshaft slip (shrink-fit slip), what is its allowable limit, and how do you check it?"
+  },
+  {
+    "s": 4,
+    "q": "What are the different types of crankshaft construction, and how are the web and crankpin joined in a semi-built crankshaft?"
+  },
+  {
+    "s": 4,
+    "q": "How do you determine whether a cylinder liner can remain in service until the next decarbonization, and what are the wear limits?"
+  },
+  {
+    "s": 4,
+    "q": "What are the different types of welding electrodes?"
+  },
+  {
+    "s": 4,
+    "q": "What current and voltage settings do you use for welding a 10 mm steel plate?"
+  },
+  {
+    "s": 4,
+    "q": "Which gases are used in oxy-acetylene welding, and what are their working pressures?"
+  },
+  {
+    "s": 4,
+    "q": "Explain the procedure for overhauling and pressure-testing a fuel injector valve."
+  },
+  {
+    "s": 4,
+    "q": "When an Oil Mist Detector (OMD) alarm sounds, how do you verify if it is genuine or a false alarm, and what actions do you take?"
+  },
+  {
+    "s": 4,
+    "q": "What forces act inside a purifier bowl after bowl closing?"
+  },
+  {
+    "s": 4,
+    "q": "How do you check connecting rod length and alignment?"
+  },
+  {
+    "s": 4,
+    "q": "What specifications do you provide when ordering a bolt?"
+  },
+  {
+    "s": 4,
+    "q": "Which parts are inspected during a centrifugal pump overhaul, and what material is used for the wear ring?"
+  },
+  {
+    "s": 4,
+    "q": "Explain the step-by-step procedure for taking over and keeping an engine room watch."
+  },
+  {
+    "s": 4,
+    "q": "What major maintenance jobs were carried out in the engine room during your contract?"
+  },
+  {
+    "s": 4,
+    "q": "What are the safeties fitted on a Main Air Compressor (MAC)?"
+  },
+  {
+    "s": 4,
+    "q": "What are the reasons for a purifier overflowing through the water outlet or sludge ports?"
+  },
+  {
+    "s": 4,
+    "q": "What are the possible reasons for a boiler flame failure alarm?"
+  },
+  {
+    "s": 4,
+    "q": "What items are checked on an engine room arrival checklist?"
+  },
+  {
+    "s": 4,
+    "q": "What are the different types of oil burners used in marine boilers?"
+  },
+  {
+    "s": 4,
+    "q": "What is the full form of MROL (Minimum Recommended Operating Level / Maintenance Record)?"
+  },
+  {
+    "s": 4,
+    "q": "What safeties are fitted on an engine room overhead crane, and what type of brake is used (electromagnetic brake)?"
+  },
+  {
+    "s": 4,
+    "q": "Explain the procedure and safety precautions for removing and overhauling an auxiliary engine fuel injector."
+  },
+  {
+    "s": 4,
+    "q": "How is power generated in the main engine and transmitted to the propeller shaft?"
+  },
+  {
+    "s": 4,
+    "q": "List all essential boiler mountings and their functions."
+  },
+  {
+    "s": 4,
+    "q": "What checks are carried out during a scavenge space inspection?"
+  },
+  {
+    "s": 4,
+    "q": "Explain the procedure and checks for overhauling an auxiliary engine cylinder head."
+  },
+  {
+    "s": 4,
+    "q": "Compare single-stage and multi-stage air compressors, and explain why multi-staging is used."
+  },
+  {
+    "s": 4,
+    "q": "What is the purpose of a bursting disc, and where is it fitted?"
+  },
+  {
+    "s": 4,
+    "q": "What causes short-cycling in a refrigeration compressor?"
+  },
+  {
+    "s": 4,
+    "q": "What checks do you carry out when starting and stopping an air conditioning (A/C) plant?"
+  },
+  {
+    "s": 4,
+    "q": "What is the step-by-step procedure for cleaning a duplex lubricating oil filter?"
+  },
+  {
+    "s": 4,
+    "q": "What are the reasons for high exhaust temperature deviation in one cylinder of an auxiliary engine?"
+  },
+  {
+    "s": 4,
+    "q": "What are the reasons for the lubricating oil sump level increasing in an auxiliary engine, and how can fuel oil enter the sump?"
+  },
+  {
+    "s": 4,
+    "q": "What causes an increase in scavenge space temperature in an auxiliary engine?"
+  },
+  {
+    "s": 4,
+    "q": "What type of pump is used as an auxiliary engine lubricating oil pump?"
+  },
+  {
+    "s": 4,
+    "q": "How do you temporarily stop a leak at a seawater line elbow joint without isolating the line or removing the joint?"
+  },
+  {
+    "s": 4,
+    "q": "How can you check auxiliary engine bearing clearance without opening the crankcase doors?"
+  },
+  {
+    "s": 4,
+    "q": "How do you detect if an auxiliary engine cylinder liner is cracked or leaking jacket cooling water?"
+  },
+  {
+    "s": 1,
+    "q": "What are the safety devices and trips in an Inert Gas (IG) system?"
+  },
+  {
+    "s": 1,
+    "q": "Explain the complete enclosed space entry permit procedure and precautions."
+  },
+  {
+    "s": 1,
+    "q": "Define rise of floor, camber, and tumblehome in ship construction."
+  },
+  {
+    "s": 1,
+    "q": "What is the Emergency Shutdown (ESD) timing requirement on tankers?"
+  },
+  {
+    "s": 1,
+    "q": "What are DOC (Document of Compliance) and SMC (Safety Management Certificate), who issues them, and what is their validity?"
+  },
+  {
+    "s": 1,
+    "q": "What is meant by 'similar ships' under maritime regulations?"
+  },
+  {
+    "s": 1,
+    "q": "What is COSWP (Code of Safe Working Practices for Merchant Seafarers)?"
+  },
+  {
+    "s": 1,
+    "q": "Differentiate between Flag State Control (FSC) and Port State Control (PSC) inspections."
+  },
+  {
+    "s": 1,
+    "q": "What is a SART (Search and Rescue Transponder), how does it work, and what are its testing requirements?"
+  },
+  {
+    "s": 1,
+    "q": "State the MARPOL Annex I discharge criteria for machinery spaces and cargo spaces."
+  },
+  {
+    "s": 1,
+    "q": "Explain the inspection and maintenance requirements for portable foam fire extinguishers."
+  },
+  {
+    "s": 1,
+    "q": "Explain the working principle of ICCP (Impressed Current Cathodic Protection) and MGPS (Marine Growth Prevention System)."
+  },
+  {
+    "s": 1,
+    "q": "Define Metacenter (M) and Metacentric Height (GM), and distinguish between stable, unstable, and neutral equilibrium."
+  },
+  {
+    "s": 1,
+    "q": "Explain the key provisions of SOLAS Chapter IX (ISM Code), Chapter XII (Bulk Carrier Safety), and Chapter XIII (Verification of Compliance)."
+  },
+  {
+    "s": 1,
+    "q": "Explain MARPOL Annex VI regulations, certificates (IAPP/EIAPP), and how NOx and SOx pollute the atmosphere (including chemical reactions)."
+  },
+  {
+    "s": 1,
+    "q": "Explain the components, pre-use checks, low-pressure alarm test, and working duration calculation of an SCBA set."
+  },
+  {
+    "s": 1,
+    "q": "What is an angle of loll, what causes it, and how do you correct it safely?"
+  },
+  {
+    "s": 1,
+    "q": "Explain the operation, safeties, control cabinet location, and maintenance checks of a fixed CO2 fire-fighting system."
+  },
+  {
+    "s": 1,
+    "q": "Differentiate between AIS and LRIT."
+  },
+  {
+    "s": 1,
+    "q": "Explain the step-by-step bunkering procedure, checklist, and SOPEP requirements."
+  },
+  {
+    "s": 1,
+    "q": "What are the different classes of fire, and which extinguishing media are used for each?"
+  },
+  {
+    "s": 1,
+    "q": "What are the different types of bulkheads onboard, what materials are used, and why are bulkheads fitted?"
+  },
+  {
+    "s": 1,
+    "q": "Explain the water mist (hyper-mist) fire-fighting system: detectors, tank source, pump type, and operating pressure."
+  },
+  {
+    "s": 1,
+    "q": "What are the fire-resistance timings, temperature limits, and insulation materials used for Class A, B, and C bulkheads?"
+  },
+  {
+    "s": 1,
+    "q": "What is a solid floor in double-bottom ship construction, where is it located, and what is its purpose?"
+  },
+  {
+    "s": 1,
+    "q": "Define TPC (Tonnes Per Centimetre Immersion), and explain whether it remains constant or varies with draft and water density."
+  },
+  {
+    "s": 1,
+    "q": "Define Deadweight (DWT), Lightweight (LWT), Displacement, Gross Tonnage (GT/GRT), and Net Tonnage (NT/NRT)."
+  },
+  {
+    "s": 1,
+    "q": "How do halogens (Halon) deplete the ozone layer? Explain the chemical reactions involved."
+  },
+  {
+    "s": 1,
+    "q": "Explain galvanic corrosion and how sacrificial anodes protect the ship's hull."
+  },
+  {
+    "s": 1,
+    "q": "Explain the SOLAS regulations, chemicals used, anti-caking agents, and safety checks for a fixed Dry Chemical Powder (DCP) system."
+  },
+  {
+    "s": 1,
+    "q": "Explain the differences between Oil Record Book (ORB) Part I and Part II."
+  },
+  {
+    "s": 1,
+    "q": "What are the sheer strake and garboard strake, and what other hull strakes are present?"
+  },
+  {
+    "s": 1,
+    "q": "How is rudder weight calculated, and how is the weight of the rudder transferred to the ship's hull?"
+  },
+  {
+    "s": 1,
+    "q": "What are the different types of ship hull resistance in sea conditions?"
+  },
+  {
+    "s": 1,
+    "q": "What is the definition of an anti-rolling device, and how do bilge keels, fin stabilizers, and gyroscopic stabilizers work?"
+  },
+  {
+    "s": 1,
+    "q": "Define skew and pitch of a propeller, and differentiate between right-handed and left-handed propellers."
+  },
+  {
+    "s": 1,
+    "q": "What are AFFF and AR-AFFF, and which foam type is used on chemical tankers?"
+  },
+  {
+    "s": 1,
+    "q": "Explain the Free Surface Effect (FSE) and how it is minimized onboard."
+  },
+  {
+    "s": 1,
+    "q": "Differentiate between low-expansion and high-expansion foam (expansion ratios and concentrations) and state where each is used."
+  },
+  {
+    "s": 1,
+    "q": "How do you fight an engine room fire step by step?"
+  },
+  {
+    "s": 1,
+    "q": "What is the maximum rudder angle, and what is the typical length of a bilge keel?"
+  },
+  {
+    "s": 1,
+    "q": "Define reserve buoyancy, stiff ship, and tender ship."
+  },
+  {
+    "s": 1,
+    "q": "What safeties are fitted on the fire main line, and what are the SOLAS regulations for an emergency fire pump?"
+  },
+  {
+    "s": 1,
+    "q": "How are Suez Canal and Panama Canal tonnages calculated differently from standard Gross/Net Tonnage?"
+  },
+  {
+    "s": 1,
+    "q": "Differentiate between an IMO number and an MMSI number, and explain where each is used."
+  },
+  {
+    "s": 1,
+    "q": "Explain the working principle of an Oily Water Separator (OWS), its alarms/trips, how to test the 3-way valve, and whether it can be run in port."
+  },
+  {
+    "s": 1,
+    "q": "What are the SOLAS markings and maintenance checks required for a lifebuoy?"
+  },
+  {
+    "s": 1,
+    "q": "What does the ISI / approval marking on a lifeboat indicate, and what STCW courses and regulations apply to seafarers?"
+  }
+]

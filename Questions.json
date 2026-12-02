@@ -1,1331 +1,1017 @@
 [
   {
-    "s": 4,
-    "q": "How do you measure rudder bearing clearance?"
-  },
-  {
-    "s": 4,
-    "q": "How do you measure propeller clearance, and what happens if the clearance exceeds limits?"
-  },
-  {
-    "s": 4,
-    "q": "How do you measure main engine thrust bearing clearance?"
-  },
-  {
-    "s": 4,
-    "q": "How do you measure auxiliary engine axial bearing clearance?"
-  },
-  {
-    "s": 4,
-    "q": "What are the different types of welding used onboard?"
-  },
-  {
-    "s": 4,
-    "q": "Which gases are used in gas cutting, and what is the specific working pressure of each gas?"
-  },
-  {
-    "s": 4,
-    "q": "What checks do you carry out on a cylinder liner during overhaul?"
-  },
-  {
-    "s": 4,
-    "q": "Where does maximum wear occur in a cylinder liner: forward-aft or port-starboard, and why?"
-  },
-  {
-    "s": 4,
-    "q": "What is the type of main engine on your last ship, and what does ME-C stand for?"
-  },
-  {
-    "s": 4,
-    "q": "Can a main engine run without a turbocharger, and what precautions are required?"
-  },
-  {
-    "s": 4,
-    "q": "What causes a secondary crankcase explosion, and how is it prevented?"
-  },
-  {
-    "s": 4,
-    "q": "Can a main engine run without a governor?"
-  },
-  {
-    "s": 4,
-    "q": "What are the different types of boiler safety valves?"
-  },
-  {
-    "s": 4,
-    "q": "Where is the thrust bearing located in an auxiliary engine?"
-  },
-  {
-    "s": 1,
-    "q": "What are the differences between balanced, semi-balanced, and unbalanced rudders, and how is a rudder fixed to the hull?"
-  },
-  {
-    "s": 4,
-    "q": "Explain the vapour compression refrigeration cycle."
-  },
-  {
-    "s": 4,
-    "q": "Which refrigerants are used onboard, and what are the desirable properties of a refrigerant?"
-  },
-  {
-    "s": 4,
-    "q": "What is bumping clearance in a reciprocating compressor, and how is it measured and adjusted?"
-  },
-  {
-    "s": 4,
-    "q": "Why are two concentric valve springs provided on cylinder head valves?"
-  },
-  {
-    "s": 4,
-    "q": "What is the function of a Rotocap on an exhaust valve?"
-  },
-  {
-    "s": 4,
-    "q": "What are the common types of welding defects?"
-  },
-  {
-    "s": 4,
-    "q": "What is meant by 2G and 3G welding positions?"
-  },
-  {
-    "s": 4,
-    "q": "What certification is required for a professional welder?"
-  },
-  {
-    "s": 4,
-    "q": "What is propeller drop, and how is it measured?"
-  },
-  {
-    "s": 4,
-    "q": "How do you measure main bearing clearance and bottom-end bearing clearance?"
-  },
-  {
-    "s": 4,
-    "q": "What is the purpose of a thrust bearing, and how is its clearance measured?"
-  },
-  {
-    "s": 4,
-    "q": "How do you take crankshaft deflections, and what do the readings indicate?"
-  },
-  {
-    "s": 4,
-    "q": "What is Mean Effective Pressure (MEP)?"
-  },
-  {
-    "s": 4,
-    "q": "Explain the construction and function of a main engine piston rod stuffing box."
-  },
-  {
-    "s": 4,
-    "q": "When a piston is removed during overhaul, what clearances do you measure?"
-  },
-  {
-    "s": 4,
-    "q": "Explain cavitation in centrifugal pumps and propellers, and how to prevent it."
-  },
-  {
-    "s": 4,
-    "q": "What clearances are measured during the overhaul of a centrifugal pump?"
-  },
-  {
-    "s": 4,
-    "q": "What is the difference between destructive and non-destructive testing (NDT)? Give examples of each."
-  },
-  {
-    "s": 4,
-    "q": "How is a boiler accumulation pressure test carried out?"
-  },
-  {
-    "s": 4,
-    "q": "What is a paring disc in a purifier, and how does it work?"
-  },
-  {
-    "s": 4,
-    "q": "How do you carry out a boiler gauge glass blow-down procedure?"
-  },
-  {
-    "s": 4,
-    "q": "During your watch, an exhaust valve high-temperature alarm sounds. What actions will you take?"
-  },
-  {
-    "s": 4,
-    "q": "What are the causes, indications, and actions for a scavenge fire?"
-  },
-  {
-    "s": 4,
-    "q": "Explain the reversing mechanism and procedure for a 2-stroke marine diesel engine."
-  },
-  {
-    "s": 4,
-    "q": "Explain the procedure for checking and adjusting tappet clearance, why it is provided, and what happens if it is too high or too low."
-  },
-  {
-    "s": 4,
-    "q": "Explain the procedure for overhauling and timing a marine fuel injection pump."
-  },
-  {
-    "s": 4,
-    "q": "What checks do you carry out during a crankcase inspection?"
-  },
-  {
-    "s": 4,
-    "q": "What are the different types of bearings used in a 2-stroke crosshead main engine?"
-  },
-  {
-    "s": 4,
-    "q": "What is crankshaft slip (shrink-fit slip), what is its allowable limit, and how do you check it?"
-  },
-  {
-    "s": 4,
-    "q": "What are the different types of crankshaft construction, and how are the web and crankpin joined in a semi-built crankshaft?"
-  },
-  {
-    "s": 4,
-    "q": "How do you determine whether a cylinder liner can remain in service until the next decarbonization, and what are the wear limits?"
-  },
-  {
-    "s": 4,
-    "q": "What are the different types of welding electrodes?"
-  },
-  {
-    "s": 4,
-    "q": "What current and voltage settings do you use for welding a 10 mm steel plate?"
-  },
-  {
-    "s": 4,
-    "q": "Which gases are used in oxy-acetylene welding, and what are their working pressures?"
-  },
-  {
-    "s": 4,
-    "q": "Explain the procedure for overhauling and pressure-testing a fuel injector valve."
-  },
-  {
-    "s": 4,
-    "q": "When an Oil Mist Detector (OMD) alarm sounds, how do you verify if it is genuine or a false alarm, and what actions do you take?"
-  },
-  {
-    "s": 4,
-    "q": "What forces act inside a purifier bowl after bowl closing?"
-  },
-  {
-    "s": 4,
-    "q": "How do you check connecting rod length and alignment?"
-  },
-  {
-    "s": 4,
-    "q": "What specifications do you provide when ordering a bolt?"
-  },
-  {
-    "s": 4,
-    "q": "Which parts are inspected during a centrifugal pump overhaul, and what material is used for the wear ring?"
-  },
-  {
-    "s": 4,
-    "q": "Explain the step-by-step procedure for taking over and keeping an engine room watch."
-  },
-  {
-    "s": 4,
-    "q": "What major maintenance jobs were carried out in the engine room during your contract?"
-  },
-  {
-    "s": 4,
-    "q": "What are the safeties fitted on a Main Air Compressor (MAC)?"
-  },
-  {
-    "s": 4,
-    "q": "What are the reasons for a purifier overflowing through the water outlet or sludge ports?"
-  },
-  {
-    "s": 4,
-    "q": "What are the possible reasons for a boiler flame failure alarm?"
-  },
-  {
-    "s": 4,
-    "q": "What items are checked on an engine room arrival checklist?"
-  },
-  {
-    "s": 4,
-    "q": "What are the different types of oil burners used in marine boilers?"
-  },
-  {
-    "s": 4,
-    "q": "What is the full form of MROL (Minimum Recommended Operating Level / Maintenance Record)?"
-  },
-  {
-    "s": 4,
-    "q": "What safeties are fitted on an engine room overhead crane, and what type of brake is used (electromagnetic brake)?"
-  },
-  {
-    "s": 4,
-    "q": "Explain the procedure and safety precautions for removing and overhauling an auxiliary engine fuel injector."
-  },
-  {
-    "s": 4,
-    "q": "How is power generated in the main engine and transmitted to the propeller shaft?"
-  },
-  {
-    "s": 4,
-    "q": "List all essential boiler mountings and their functions."
-  },
-  {
-    "s": 4,
-    "q": "What checks are carried out during a scavenge space inspection?"
-  },
-  {
-    "s": 4,
-    "q": "Explain the procedure and checks for overhauling an auxiliary engine cylinder head."
-  },
-  {
-    "s": 4,
-    "q": "Compare single-stage and multi-stage air compressors, and explain why multi-staging is used."
-  },
-  {
-    "s": 4,
-    "q": "What is the purpose of a bursting disc, and where is it fitted?"
-  },
-  {
-    "s": 4,
-    "q": "What causes short-cycling in a refrigeration compressor?"
-  },
-  {
-    "s": 4,
-    "q": "What checks do you carry out when starting and stopping an air conditioning (A/C) plant?"
-  },
-  {
-    "s": 4,
-    "q": "What is the step-by-step procedure for cleaning a duplex lubricating oil filter?"
-  },
-  {
-    "s": 4,
-    "q": "What are the reasons for high exhaust temperature deviation in one cylinder of an auxiliary engine?"
-  },
-  {
-    "s": 4,
-    "q": "What are the reasons for the lubricating oil sump level increasing in an auxiliary engine, and how can fuel oil enter the sump?"
-  },
-  {
-    "s": 4,
-    "q": "What causes an increase in scavenge space temperature in an auxiliary engine?"
-  },
-  {
-    "s": 4,
-    "q": "What type of pump is used as an auxiliary engine lubricating oil pump?"
-  },
-  {
-    "s": 4,
-    "q": "How do you temporarily stop a leak at a seawater line elbow joint without isolating the line or removing the joint?"
-  },
-  {
-    "s": 4,
-    "q": "How can you check auxiliary engine bearing clearance without opening the crankcase doors?"
-  },
-  {
-    "s": 4,
-    "q": "How do you detect if an auxiliary engine cylinder liner is cracked or leaking jacket cooling water?"
-  },
-  {
-    "s": 1,
-    "q": "What are the safety devices and trips in an Inert Gas (IG) system?"
-  },
-  {
-    "s": 1,
-    "q": "Explain the complete enclosed space entry permit procedure and precautions."
-  },
-  {
-    "s": 1,
-    "q": "Define rise of floor, camber, and tumblehome in ship construction."
-  },
-  {
-    "s": 1,
-    "q": "What is the Emergency Shutdown (ESD) timing requirement on tankers?"
-  },
-  {
-    "s": 1,
-    "q": "What are DOC (Document of Compliance) and SMC (Safety Management Certificate), who issues them, and what is their validity?"
-  },
-  {
-    "s": 1,
-    "q": "What is meant by 'similar ships' under maritime regulations?"
-  },
-  {
-    "s": 1,
-    "q": "What is COSWP (Code of Safe Working Practices for Merchant Seafarers)?"
-  },
-  {
-    "s": 1,
-    "q": "Differentiate between Flag State Control (FSC) and Port State Control (PSC) inspections."
-  },
-  {
-    "s": 1,
-    "q": "What is a SART (Search and Rescue Transponder), how does it work, and what are its testing requirements?"
-  },
-  {
-    "s": 1,
-    "q": "State the MARPOL Annex I discharge criteria for machinery spaces and cargo spaces."
-  },
-  {
-    "s": 1,
-    "q": "Explain the inspection and maintenance requirements for portable foam fire extinguishers."
-  },
-  {
-    "s": 1,
-    "q": "Explain the working principle of ICCP (Impressed Current Cathodic Protection) and MGPS (Marine Growth Prevention System)."
-  },
-  {
-    "s": 1,
-    "q": "Define Metacenter (M) and Metacentric Height (GM), and distinguish between stable, unstable, and neutral equilibrium."
-  },
-  {
-    "s": 1,
-    "q": "Explain the key provisions of SOLAS Chapter IX (ISM Code), Chapter XII (Bulk Carrier Safety), and Chapter XIII (Verification of Compliance)."
-  },
-  {
-    "s": 1,
-    "q": "Explain MARPOL Annex VI regulations, certificates (IAPP/EIAPP), and how NOx and SOx pollute the atmosphere (including chemical reactions)."
-  },
-  {
-    "s": 1,
-    "q": "Explain the components, pre-use checks, low-pressure alarm test, and working duration calculation of an SCBA set."
-  },
-  {
-    "s": 1,
-    "q": "What is an angle of loll, what causes it, and how do you correct it safely?"
-  },
-  {
-    "s": 1,
-    "q": "Explain the operation, safeties, control cabinet location, and maintenance checks of a fixed CO2 fire-fighting system."
-  },
-  {
-    "s": 1,
-    "q": "Differentiate between AIS and LRIT."
-  },
-  {
-    "s": 1,
-    "q": "Explain the step-by-step bunkering procedure, checklist, and SOPEP requirements."
-  },
-  {
-    "s": 1,
-    "q": "What are the different classes of fire, and which extinguishing media are used for each?"
-  },
-  {
-    "s": 1,
-    "q": "What are the different types of bulkheads onboard, what materials are used, and why are bulkheads fitted?"
-  },
-  {
-    "s": 1,
-    "q": "Explain the water mist (hyper-mist) fire-fighting system: detectors, tank source, pump type, and operating pressure."
-  },
-  {
-    "s": 1,
-    "q": "What are the fire-resistance timings, temperature limits, and insulation materials used for Class A, B, and C bulkheads?"
-  },
-  {
-    "s": 1,
-    "q": "What is a solid floor in double-bottom ship construction, where is it located, and what is its purpose?"
-  },
-  {
-    "s": 1,
-    "q": "Define TPC (Tonnes Per Centimetre Immersion), and explain whether it remains constant or varies with draft and water density."
-  },
-  {
-    "s": 1,
-    "q": "Define Deadweight (DWT), Lightweight (LWT), Displacement, Gross Tonnage (GT/GRT), and Net Tonnage (NT/NRT)."
-  },
-  {
-    "s": 1,
-    "q": "How do halogens (Halon) deplete the ozone layer? Explain the chemical reactions involved."
-  },
-  {
-    "s": 1,
-    "q": "Explain galvanic corrosion and how sacrificial anodes protect the ship's hull."
-  },
-  {
-    "s": 1,
-    "q": "Explain the SOLAS regulations, chemicals used, anti-caking agents, and safety checks for a fixed Dry Chemical Powder (DCP) system."
-  },
-  {
-    "s": 1,
-    "q": "Explain the differences between Oil Record Book (ORB) Part I and Part II."
-  },
-  {
-    "s": 1,
-    "q": "What are the sheer strake and garboard strake, and what other hull strakes are present?"
-  },
-  {
-    "s": 1,
-    "q": "How is rudder weight calculated, and how is the weight of the rudder transferred to the ship's hull?"
-  },
-  {
-    "s": 1,
-    "q": "What are the different types of ship hull resistance in sea conditions?"
-  },
-  {
-    "s": 1,
-    "q": "What is the definition of an anti-rolling device, and how do bilge keels, fin stabilizers, and gyroscopic stabilizers work?"
-  },
-  {
-    "s": 1,
-    "q": "Define skew and pitch of a propeller, and differentiate between right-handed and left-handed propellers."
-  },
-  {
-    "s": 1,
-    "q": "What are AFFF and AR-AFFF, and which foam type is used on chemical tankers?"
-  },
-  {
-    "s": 1,
-    "q": "Explain the Free Surface Effect (FSE) and how it is minimized onboard."
-  },
-  {
-    "s": 1,
-    "q": "Differentiate between low-expansion and high-expansion foam (expansion ratios and concentrations) and state where each is used."
-  },
-  {
-    "s": 1,
-    "q": "How do you fight an engine room fire step by step?"
-  },
-  {
-    "s": 1,
-    "q": "What is the maximum rudder angle, and what is the typical length of a bilge keel?"
-  },
-  {
-    "s": 1,
-    "q": "Define reserve buoyancy, stiff ship, and tender ship."
-  },
-  {
-    "s": 1,
-    "q": "What safeties are fitted on the fire main line, and what are the SOLAS regulations for an emergency fire pump?"
-  },
-  {
-    "s": 1,
-    "q": "How are Suez Canal and Panama Canal tonnages calculated differently from standard Gross/Net Tonnage?"
-  },
-  {
-    "s": 1,
-    "q": "Differentiate between an IMO number and an MMSI number, and explain where each is used."
-  },
-  {
-    "s": 1,
-    "q": "Explain the working principle of an Oily Water Separator (OWS), its alarms/trips, how to test the 3-way valve, and whether it can be run in port."
-  },
-  {
-    "s": 1,
-    "q": "What are the SOLAS markings and maintenance checks required for a lifebuoy?"
-  },
-  {
-    "s": 1,
-    "q": "What does the ISI / approval marking on a lifeboat indicate, and what STCW courses and regulations apply to seafarers?"
-  },
-  {
     "s": 1,
-    "q": "What are the differences between balanced, semi-balanced, and unbalanced rudders, and how is a rudder fixed to the hull?"
+    "q": "What are the differences between balanced, semi-balanced, and unbalanced rudders, and how is a rudder fixed to the hull?",
+    "a": "In an unbalanced rudder, the entire blade area lies aft of the rudder stock axis, requiring maximum steering torque. A semi-balanced rudder has 15–20% of its area forward of the axis (below the horn), while a balanced rudder has 20–30% forward to reduce torque across all angles. The rudder is attached to the hull via a tapered palm coupling with fitted bolts and a hydraulic nut, supported by a carrier bearing and pintles in the stern frame."
   },
   {
     "s": 1,
-    "q": "What are the safety devices and trips in an Inert Gas (IG) system?"
+    "q": "What are the safety devices and trips in an Inert Gas (IG) system?",
+    "a": "Key IG safeties include the deck water seal (prevents cargo vapor backflow), mechanical non-return valve, pressure/vacuum (P/V) breaker, and liquid-filled P/V valves. Automatic trips shut down the IG blowers or close the main IG isolating valve on high scrubber water level, low scrubber water flow, high gas temperature (>65°C), high O2 content (>5% or >8%), or low IG main pressure."
   },
   {
     "s": 1,
-    "q": "Explain the complete enclosed space entry permit procedure, checklist, and precautions."
+    "q": "Explain the complete enclosed space entry permit procedure, checklist, and precautions.",
+    "a": "First, perform a risk assessment, isolate all pipelines/electrical equipment, and thoroughly ventilate the space. Test the atmosphere from outside using a calibrated multi-gas meter (O2: 20.9%, LEL: <1%, H2S/CO: 0 ppm), issue a time-bound permit signed by the Master and responsible officer, and post a standby attendant at the entrance with communication, rescue gear, and an SCBA set ready before entry."
   },
   {
     "s": 1,
-    "q": "Define rise of floor, camber, and tumblehome in ship construction."
+    "q": "Define rise of floor, camber, and tumblehome in ship construction.",
+    "a": "Rise of floor is the upward slope of the ship's bottom plating from the keel toward the bilge to aid drainage to the bilge wells. Camber is the transverse upward curvature of the weather deck from the deck edge to the centerline to shed green water quickly. Tumblehome is the inward inclination of the ship's upper side shell plating above the waterline toward the deck edge."
   },
   {
     "s": 1,
-    "q": "What is the Emergency Shutdown (ESD) activation timing requirement on tankers and LPG carriers?"
+    "q": "What is the Emergency Shutdown (ESD) activation timing requirement on tankers and LPG carriers?",
+    "a": "Under IGC and IBC Codes, the Emergency Shutdown (ESD) system must automatically close manifold and cargo valves smoothly to prevent surge pressures. On gas carriers, ESD valves must fully close within 30 seconds of activation (and pumps stop immediately), while on oil/chemical tankers, ESD closure times are typically set between 15 and 30 seconds depending on loading rate."
   },
   {
     "s": 1,
-    "q": "What are DOC (Document of Compliance) and SMC (Safety Management Certificate), who issues them, and what is their validity?"
+    "q": "What are DOC (Document of Compliance) and SMC (Safety Management Certificate), who issues them, and what is their validity?",
+    "a": "The DOC is issued to the shipping company after verifying its Safety Management System (SMS) ashore, while the SMC is issued to each individual ship confirming onboard SMS implementation. Both are issued by the Flag State Administration or a Recognized Organization (Class) under SOLAS Chapter IX (ISM Code) and are valid for 5 years, subject to annual DOC verifications and one intermediate SMC verification between the 2nd and 3rd anniversaries."
   },
   {
     "s": 1,
-    "q": "What is meant by 'similar ships' under maritime regulations?"
+    "q": "What is meant by 'similar ships' under maritime regulations?",
+    "a": "Under MARPOL Annex VI and SOLAS, 'similar ships' refer to vessels built to the same hull design, propulsion arrangement, and structural configuration by the same shipyard (sister ships). Data from inclining experiments, lightship checks, or NOx/EEDI sea trials of a lead vessel may be applied to sister ships if their lightship displacement varies within strict statutory limits (typically 1–2%)."
   },
   {
     "s": 1,
-    "q": "What is COSWP (Code of Safe Working Practices for Merchant Seafarers)?"
+    "q": "What is COSWP (Code of Safe Working Practices for Merchant Seafarers)?",
+    "a": "COSWP is a comprehensive UK MCA statutory guidance manual carried onboard ships detailing best practices for occupational health, safety, and risk management. It covers permit-to-work systems, enclosed space entry, working aloft/overside, PPE, lifting gear, and electrical safety, and must be accessible to all crew members onboard."
   },
   {
     "s": 1,
-    "q": "Differentiate between Flag State Control (FSC) and Port State Control (PSC) inspections and duties."
+    "q": "Differentiate between Flag State Control (FSC) and Port State Control (PSC) inspections and duties.",
+    "a": "Flag State Control is enforced by the country where the ship is registered, ensuring the vessel complies with international conventions (SOLAS, MARPOL, STCW, MLC) through statutory surveys and certification. Port State Control is conducted by foreign maritime authorities on visiting vessels at their ports to verify valid certificates, safe manning, and seaworthiness, with authority to detain substandard ships."
   },
   {
     "s": 1,
-    "q": "What is a SART (Search and Rescue Transponder), how does it work, and what are its testing requirements?"
+    "q": "What is a SART (Search and Rescue Transponder), how does it work, and what are its testing requirements?",
+    "a": "A SART is a 9 GHz X-band radar transponder carried on the bridge to guide rescue vessels and aircraft to survival craft. When interrogated by a 3 cm (9 GHz) radar pulse, it transmits a response that appears on the radar screen as a line of 12 evenly spaced dots pointing toward the SART. It must be tested monthly using its built-in self-test mode (never transmitting live in port) and have its battery replaced before expiry."
   },
   {
     "s": 1,
-    "q": "State the MARPOL Annex I discharge criteria for machinery spaces and cargo spaces."
+    "q": "State the MARPOL Annex I discharge criteria for machinery spaces and cargo spaces.",
+    "a": "For machinery space bilges (ships ≥400 GT), discharge is permitted only when the ship is en route, outside Special Areas (unless using an approved 15 ppm OWS with automatic stopping device), and oil content in the effluent does not exceed 15 ppm. For oil tanker cargo spaces, the vessel must be >50 nm from nearest land, en route, discharging ≤30 liters per nautical mile, total oil discharged ≤1/30,000 of total cargo, with ODME operating."
   },
   {
     "s": 1,
-    "q": "Explain the inspection and maintenance requirements for portable foam fire extinguishers."
+    "q": "Explain the inspection and maintenance requirements for portable foam fire extinguishers.",
+    "a": "Check monthly that the extinguisher is in its designated bracket, pressure gauge is in the green zone, safety pin/seal is intact, and nozzle is unobstructed. Annually, inspect the inner container for corrosion, check hose flexibility, and verify foam concentrate expiry (typically 3–5 years for AFFF); discharge-test and hydro-test the cylinder every 5–10 years per SOLAS/FSS Code."
   },
   {
     "s": 1,
-    "q": "Explain the working principle of ICCP (Impressed Current Cathodic Protection) and MGPS (Marine Growth Prevention System)."
+    "q": "Explain the working principle of ICCP (Impressed Current Cathodic Protection) and MGPS (Marine Growth Prevention System).",
+    "a": "ICCP protects the submerged steel hull against corrosion by passing a controlled DC current from hull-mounted inert anodes (mixed metal oxide/platinized titanium) through seawater to the hull, maintaining hull potential at -850 mV to -950 mV against Ag/AgCl reference electrodes. MGPS prevents biofouling in sea chests and seawater lines by electrolyzing copper and aluminum anodes, releasing trace copper ions that deter marine organisms."
   },
   {
     "s": 1,
-    "q": "Define static stability, Metacenter (M), and Metacentric Height (GM), and distinguish between stable, unstable, and neutral equilibrium."
+    "q": "Define static stability, Metacenter (M), and Metacentric Height (GM), and distinguish between stable, unstable, and neutral equilibrium.",
+    "a": "Static stability is a ship's ability to return to its upright position after being heeled by an external force; the Metacenter (M) is the intersection point of consecutive vertical lines of buoyancy at small heel angles, and GM is the vertical distance between Center of Gravity (G) and M. A ship is stable when M is above G (+GM, righting lever GZ), neutral when M coincides with G (zero GM), and unstable when M is below G (-GM, capsizing lever)."
   },
   {
     "s": 1,
-    "q": "Explain the key provisions of SOLAS Chapter IX (ISM Code), Chapter XII (Bulk Carrier Safety), and Chapter XIII (Verification of Compliance)."
+    "q": "Explain the key provisions of SOLAS Chapter IX (ISM Code), Chapter XII (Bulk Carrier Safety), and Chapter XIII (Verification of Compliance).",
+    "a": "SOLAS Chapter IX mandates the ISM Code, requiring companies and ships to maintain a certified Safety Management System (DOC and SMC). Chapter XII sets additional structural and damage stability rules for bulk carriers ≥150 m carrying high-density cargoes, including water ingress alarms and dewatering systems. Chapter XIII makes the IMO Member State Audit Scheme (IMSAS) mandatory to verify Flag State implementation of SOLAS."
   },
   {
     "s": 1,
-    "q": "Explain MARPOL Annex VI regulations, certificates (IAPP/EIAPP), sulphur limits, and how NOx and SOx pollute the atmosphere (including chemical reactions)."
+    "q": "Explain MARPOL Annex VI regulations, certificates (IAPP/EIAPP), sulphur limits, and how NOx and SOx pollute the atmosphere (including chemical reactions).",
+    "a": "MARPOL Annex VI regulates air pollution, requiring an IAPP Certificate for ships ≥400 GT and EIAPP Certificates for engines >130 kW, enforcing a 0.50% global fuel sulphur cap (0.10% in ECAs) and Tier I–III NOx limits. SO2 oxidizes to SO3 and reacts with water (SO3 + H2O → H2SO4) to cause acid rain, while NO and NO2 react with moisture (2NO2 + H2O → HNO3 + HNO2) and sunlight/VOCs to form acid rain and ground-level ozone smog."
   },
   {
     "s": 1,
-    "q": "Explain the components, pre-use checks, low-pressure alarm test, and working duration calculation of an SCBA set."
+    "q": "Explain the components, pre-use checks, low-pressure alarm test, and working duration calculation of an SCBA set.",
+    "a": "An SCBA consists of a compressed air cylinder (200–300 bar), backplate harness, pressure reducer, pressure gauge, demand valve, and full-face mask. Pre-use checks verify cylinder pressure (>90%), high-pressure leak tightness (drop <10 bar/min after closing cylinder valve), face mask negative-pressure seal, and low-pressure whistle activation at 50–55 bar. Working duration (mins) = [(Cylinder Capacity in L × Pressure in bar) ÷ 40 L/min] minus 10 minutes safety margin."
   },
   {
     "s": 1,
-    "q": "What is an angle of loll, what causes it, and how do you correct it safely?"
+    "q": "What is an angle of loll, what causes it, and how do you correct it safely?",
+    "a": "An angle of loll occurs when a ship has negative initial GM (G is above M), causing it to heel to one side until BM increases enough for M to rise above G and reach equilibrium. To correct it, never transfer ballast across the ship (which causes violent flopping); instead, remove free surface effects, pump out high slack tanks, and fill low double-bottom tanks starting on the low side first to lower G."
   },
   {
     "s": 1,
-    "q": "Explain the operation, safeties, control cabinet location, maintenance checks, and why 85% gas must release within 2 minutes in a fixed CO2 fire-fighting system."
+    "q": "Explain the operation, safeties, control cabinet location, maintenance checks, and why 85% gas must release within 2 minutes in a fixed CO2 fire-fighting system.",
+    "a": "Opening the CO2 release cabinet door triggers a micro-switch that sounds the engine room CO2 alarm and trips ventilation fans and fuel pumps; pulling the pilot cylinder lever opens the master valve and gang-releases CO2 into the protected space. Control cabinets are located outside the protected space in a safe, ventilated area. For machinery spaces, 85% of the required CO2 volume must discharge within 2 minutes to rapidly drop oxygen below 15% before fire heat expands and escapes; maintenance includes 6-monthly visual checks and 2-yearly cylinder weighing/level checks."
   },
   {
     "s": 1,
-    "q": "Differentiate between AIS and LRIT."
+    "q": "Differentiate between AIS and LRIT.",
+    "a": "AIS (Automatic Identification System) broadcasts ship identity, position, course, and speed continuously on VHF frequencies to nearby ships and coastal VTS within ~20–40 nm for collision avoidance. LRIT (Long-Range Identification and Tracking) transmits ship position automatically via satellite every 6 hours exclusively to Flag States, Coastal States (within 1,000 nm), and SAR authorities for maritime security."
   },
   {
     "s": 1,
-    "q": "Explain the step-by-step bunkering procedure, checklist, viscosity verification, and SOPEP requirements."
+    "q": "Explain the step-by-step bunkering procedure, checklist, viscosity verification, and SOPEP requirements.",
+    "a": "Prior to bunkering, hold a toolbox meeting, complete the Bunkering Safety Checklist, plug scuppers, deploy SOPEP spill gear, verify tank capacities, and sign the Bunker Delivery Note (BDN) confirming sulphur and viscosity specs (verified via onboard viscometer/lab). During transfer, maintain continuous communication, monitor manifold pressure and tank soundings, collect a representative drip sample at the manifold, and slow down during topping off."
   },
   {
     "s": 1,
-    "q": "What are the different classes of fire, and which extinguishing media are used for each?"
+    "q": "What are the different classes of fire, and which extinguishing media are used for each?",
+    "a": "Class A (solid combustibles like wood/paper) uses water or foam; Class B (flammable liquids/oils) uses foam, CO2, or dry chemical powder (DCP); Class C (flammable gases) uses DCP or CO2 after isolating gas supply. Class D (combustible metals) requires special dry powder (TEC), Class E (energized electrical equipment) uses CO2 or DCP, and Class F/K (cooking oils) uses wet chemical extinguishers."
   },
   {
     "s": 1,
-    "q": "What are the different types of bulkheads onboard, what materials are used, and why are bulkheads fitted?"
+    "q": "What are the different types of bulkheads onboard, what materials are used, and why are bulkheads fitted?",
+    "a": "Ships use watertight bulkheads (collision bulkhead, engine room boundaries, cargo holds), fire-resisting bulkheads (Class A, B, C), and structural wash/swash bulkheads made of shipbuilding-grade mild or high-tensile steel (or non-combustible calcium silicate panels for Class B/C accommodation). They divide the hull into watertight compartments for damage stability, prevent fire spread, and add transverse structural strength."
   },
   {
     "s": 1,
-    "q": "Explain the water mist (hyper-mist) fire-fighting system: detectors, tank source, pump type, and operating pressure."
+    "q": "Explain the water mist (hyper-mist) fire-fighting system: detectors, tank source, pump type, and operating pressure.",
+    "a": "The local application water mist system protects high-risk machinery (main/aux engines, boilers, purifiers) using combined flame and smoke detectors that trigger automatic or manual release. It draws fresh water from a dedicated fresh water tank (for initial 20 minutes) before switching to seawater, using high-pressure positive-displacement or multistage centrifugal pumps operating at 60–140 bar (or low-pressure 8–16 bar systems) to produce fine cooling droplets."
   },
   {
     "s": 1,
-    "q": "What are the fire-resistance timings, temperature limits, and insulation materials used for Class A (including A-60), B, and C bulkheads?"
+    "q": "What are the fire-resistance timings, temperature limits, and insulation materials used for Class A (including A-60), B, and C bulkheads?",
+    "a": "Class A bulkheads are constructed of stiffened steel capable of preventing smoke and flame passage for 60 minutes, insulated with mineral wool/rockwool so average unexposed face temperature rises ≤140°C (max ≤180°C) within 60, 30, 15, or 0 minutes (A-60, A-30, A-15, A-0). Class B bulkheads use approved non-combustible panels preventing flame passage for 30 minutes (temp rise ≤140°C within 15 or 0 mins for B-15/B-0), while Class C bulkheads are simply non-combustible materials with no smoke/temperature criteria."
   },
   {
     "s": 1,
-    "q": "What are the double bottom tank structural components, and what is a solid floor, where is it located, and what is its purpose?"
+    "q": "What are the double bottom tank structural components, and what is a solid floor, where is it located, and what is its purpose?",
+    "a": "Double bottom tanks consist of the outer bottom shell, inner bottom (tank top) plating, center girder, side girders, longitudinals, and transverse floors (solid, bracket, and watertight floors). A solid floor is a full-depth vertical transverse steel plate with lightening holes and air/drain holes fitted at every frame under the engine room, cargo holds (every 3–4 frames), and pounding regions to support vertical hull loads."
   },
   {
     "s": 1,
-    "q": "Define TPC (Tonnes Per Centimetre Immersion), and explain whether it remains constant or varies with draft and water density."
+    "q": "Define TPC (Tonnes Per Centimetre Immersion), and explain whether it remains constant or varies with draft and water density.",
+    "a": "TPC is the mass in metric tonnes required to change a ship's mean draft by 1 centimeter, calculated as TPC = (Waterplane Area × Water Density) ÷ 100. It is not constant; it increases with draft as the ship's waterplane area widens (especially from lightship to loaded draft) and varies directly with water density (higher in seawater at 1.025 t/m³ than in fresh water at 1.000 t/m³)."
   },
   {
     "s": 1,
-    "q": "Define Deadweight (DWT), Lightweight (LWT), Displacement, Gross Tonnage (GT/GRT), and Net Tonnage (NT/NRT)."
+    "q": "Define Deadweight (DWT), Lightweight (LWT), Displacement, Gross Tonnage (GT/GRT), and Net Tonnage (NT/NRT).",
+    "a": "Lightweight (LWT) is the actual weight of the empty ship with machinery and liquids in pipes, Deadweight (DWT) is the total weight of cargo, fuel, fresh water, ballast, stores, and crew the ship can carry, and Displacement = LWT + DWT. Gross Tonnage (GT) is a dimensionless logarithmic measure of the ship's total enclosed volume, while Net Tonnage (NT) is a measure of the ship's cargo-carrying earning volume."
   },
   {
     "s": 1,
-    "q": "How do halogens (Halon) deplete the ozone layer? Explain the chemical reactions involved."
+    "q": "How do halogens (Halon) deplete the ozone layer? Explain the chemical reactions involved.",
+    "a": "Halons (such as Halon 1301, CF3Br) rise into the stratosphere where UV radiation breaks the carbon-bromine bond, releasing free bromine radicals (CF3Br + UV → CF3• + Br•). Each bromine radical catalytically destroys thousands of ozone molecules via Br• + O3 → BrO• + O2 followed by BrO• + O → Br• + O2, regenerating the bromine atom."
   },
   {
     "s": 1,
-    "q": "Explain galvanic corrosion and how sacrificial anodes protect the ship's hull."
+    "q": "Explain galvanic corrosion and how sacrificial anodes protect the ship's hull.",
+    "a": "Galvanic corrosion occurs when two dissimilar metals (e.g., bronze propeller and steel hull) are electrically connected in an electrolyte (seawater), causing the less noble metal (steel) to corrode as an anode. Sacrificial anodes made of a more active metal (zinc or aluminum alloys) are welded to the hull; they corrode preferentially by supplying electrons to the steel hull, turning the entire steel hull into a protected cathode."
   },
   {
     "s": 1,
-    "q": "Explain the SOLAS regulations, chemicals used, anti-caking agents, and safety checks for a fixed Dry Chemical Powder (DCP) system."
+    "q": "Explain the SOLAS regulations, chemicals used, anti-caking agents, and safety checks for a fixed Dry Chemical Powder (DCP) system.",
+    "a": "Required under the IGC/IBC Codes for gas and chemical carrier cargo decks, a fixed DCP system uses nitrogen propellant cylinders to discharge potassium bicarbonate (Purple-K) or sodium bicarbonate powder via monitors and hand hose lines for at least 45 seconds. Silicone or metallic stearates are added to prevent moisture absorption and caking; maintenance includes checking nitrogen cylinder pressures, inspecting hoses, and agitating/aerating the powder annually with dry nitrogen."
   },
   {
     "s": 1,
-    "q": "Explain the differences between Oil Record Book (ORB) Part I and Part II, and the IOPP certificate."
+    "q": "Explain the differences between Oil Record Book (ORB) Part I and Part II, and the IOPP certificate.",
+    "a": "The IOPP Certificate (valid for 5 years) certifies a ship's compliance with MARPOL Annex I equipment standards. ORB Part I is required on all ships ≥400 GT (and tankers ≥150 GT) to record machinery space operations like bilge pumping, sludge disposal, and bunkering, whereas ORB Part II is required only on oil tankers ≥150 GT to record cargo and ballast operations."
   },
   {
     "s": 1,
-    "q": "What are the sheer strake and garboard strake, and what other hull strakes are present?"
+    "q": "What are the sheer strake and garboard strake, and what other hull strakes are present?",
+    "a": "The garboard strake is the first longitudinal row of bottom shell plating immediately adjacent to the flat plate keel on both sides, while the sheer strake is the topmost strake of side shell plating meeting the strength deck. Other strakes include bottom strakes, bilge strakes (curved transition at the turn of the bilge), side shell strakes, and stealer strakes (where two strakes merge into one near the bow/stern)."
   },
   {
     "s": 1,
-    "q": "How is rudder weight calculated, and how is the weight of the rudder transferred to the ship's hull?"
+    "q": "How is rudder weight calculated, and how is the weight of the rudder transferred to the ship's hull?",
+    "a": "Rudder weight is calculated from the volume and steel density of the rudder plates, internal webs, castings, and stock (or verified via Class builder drawings/load cell during dry dock). The vertical weight of the rudder is carried by the rudder carrier bearing located inside the steering gear flat, which transfers the load directly onto heavy reinforced hull girders and floors."
   },
   {
     "s": 1,
-    "q": "What are the different types of ship hull resistance in sea conditions?"
+    "q": "What are the different types of ship hull resistance in sea conditions?",
+    "a": "Total ship resistance comprises frictional resistance (water viscosity rubbing against the wetted hull surface, ~70–80% on slow ships), wave-making resistance (energy spent creating bow and stern wave systems), eddy/form resistance (flow separation around hull/appendages), and air/wind resistance on the superstructure, plus added resistance from hull fouling and sea waves."
   },
   {
     "s": 1,
-    "q": "What is the definition of an anti-rolling device, and how do bilge keels, fin stabilizers, and gyroscopic stabilizers work?"
+    "q": "What is the definition of an anti-rolling device, and how do bilge keels, fin stabilizers, and gyroscopic stabilizers work?",
+    "a": "An anti-rolling device reduces a ship's rolling amplitude and period in a seaway to improve crew comfort, cargo safety, and propulsion efficiency. Bilge keels are passive external fins welded along the turn of the bilge that damp roll via hydrodynamic drag; active fin stabilizers tilt hydraulically like underwater wings to generate counter-roll lift; gyroscopic stabilizers use a high-speed spinning flywheel that precesses to exert an opposing torque."
   },
   {
     "s": 1,
-    "q": "Define skew and pitch of a propeller, list types of propellers, and differentiate between right-handed and left-handed propellers."
+    "q": "Define skew and pitch of a propeller, list types of propellers, and differentiate between right-handed and left-handed propellers.",
+    "a": "Pitch is the theoretical axial distance a propeller advances in one complete revolution in a solid medium, while skew is the circumferential sweep/curve of the blade tips away from the radial reference line to reduce hull vibration and cavitation. Common types include Fixed Pitch (FPP), Controllable Pitch (CPP), ducted (Kort nozzle), and contra-rotating propellers; a right-handed propeller turns clockwise when viewed from astern during ahead propulsion, whereas a left-handed propeller turns counter-clockwise."
   },
   {
     "s": 1,
-    "q": "What are AFFF and AR-AFFF, and which foam type is used on chemical tankers?"
+    "q": "What are AFFF and AR-AFFF, and which foam type is used on chemical tankers?",
+    "a": "AFFF (Aqueous Film-Forming Foam) creates a thin aqueous film over hydrocarbon fuel surfaces to suppress vapors and cool the fire, but breaks down on water-miscible polar solvents. AR-AFFF (Alcohol-Resistant AFFF) contains a polymer that forms a protective membrane between polar solvents and the foam blanket, making AR-AFFF mandatory for deck foam systems on chemical tankers."
   },
   {
     "s": 1,
-    "q": "Explain the Free Surface Effect (FSE) and how it is minimized onboard."
+    "q": "Explain the Free Surface Effect (FSE) and how it is minimized onboard.",
+    "a": "Free Surface Effect occurs when liquid in a partially filled (slack) tank shifts toward the low side as the ship heels, shifting the ship's virtual Center of Gravity upward and reducing effective GM. FSE is minimized by keeping tanks either completely pressed up (100%) or completely empty, and by subdividing wide double-bottom or deep tanks longitudinally with centerline/wing watertight bulkheads."
   },
   {
     "s": 1,
-    "q": "Differentiate between low-expansion and high-expansion foam (expansion ratios and concentrations), state where each is used, and explain the isolation valve in a fixed foam system."
+    "q": "Differentiate between low-expansion and high-expansion foam (expansion ratios and concentrations), state where each is used, and explain the isolation valve in a fixed foam system.",
+    "a": "Low-expansion foam has an expansion ratio up to 20:1 (using 1%, 3%, or 6% concentrate) and is used on tanker cargo decks and helidecks to form a heavy wind-resistant blanket, whereas high-expansion foam has a ratio between 200:1 and 1000:1 (typically 1.5–3% concentrate) and is used to totally flood enclosed machinery spaces or cargo holds. The isolation valve in a fixed deck foam main separates the system into sections so a damaged section can be isolated without losing foam supply to the rest of the deck."
   },
   {
     "s": 1,
-    "q": "How do you fight an engine room fire step by step?"
+    "q": "How do you fight an engine room fire step by step?",
+    "a": "Raise the general alarm, inform the Bridge immediately, and attempt initial firefighting with portable/semi-portable extinguishers only if safe to do so. If the fire is uncontrollable, evacuate all personnel, conduct a headcount, close all skylights, dampers, and quick-closing fuel valves, trip ventilation fans and fuel pumps, confirm boundary cooling, and release the fixed CO2 or high-expansion foam system on the Master's order."
   },
   {
     "s": 1,
-    "q": "What is the maximum rudder angle, and what is the typical length of a bilge keel?"
+    "q": "What is the maximum rudder angle, and what is the typical length of a bilge keel?",
+    "a": "The maximum hard-over rudder angle is 35° to port and starboard (with mechanical rudder stops fitted around 37°–38° to prevent damage). A bilge keel typically extends over the middle 40% to 60% of the ship's length along the flat turn of the bilge, tapered smoothly at both ends to avoid stress concentrations."
   },
   {
     "s": 1,
-    "q": "Define reserve buoyancy, freeboard (and which ship type has the largest freeboard), stiff ship, and tender ship."
+    "q": "Define reserve buoyancy, freeboard (and which ship type has the largest freeboard), stiff ship, and tender ship.",
+    "a": "Reserve buoyancy is the watertight enclosed volume of the hull above the summer load waterline, and freeboard is the vertical distance from the waterline to the upper edge of the deck line (passenger ships and container/Ro-Ro vessels have the largest freeboard). A stiff ship has an excessively large GM, causing rapid, violent rolling, whereas a tender ship has a very small GM, resulting in slow, sluggish rolling and larger heel angles."
   },
   {
     "s": 1,
-    "q": "What safeties are fitted on the fire main line and fire hydrants, and what are the SOLAS regulations for an emergency fire pump?"
+    "q": "What safeties are fitted on the fire main line and fire hydrants, and what are the SOLAS regulations for an emergency fire pump?",
+    "a": "The fire main has a relief valve (if pumps can exceed system design pressure), an isolating valve outside the machinery space to separate engine room and deck mains, and drain valves; hydrants have screw-down globe valves with international shore connection compatibility. Under SOLAS II-2, the emergency fire pump must be independently driven, located outside the machinery space, capable of delivering two simultaneous jets of water (min pressure 2.5–2.7 bar), and have a capacity ≥40% of total required fire pump capacity (min 25 m³/hr) with a 3-hour fuel supply (18 hours total)."
   },
   {
     "s": 1,
-    "q": "How are Suez Canal and Panama Canal tonnages calculated differently from standard Gross/Net Tonnage?"
+    "q": "How are Suez Canal and Panama Canal tonnages calculated differently from standard Gross/Net Tonnage?",
+    "a": "Unlike standard ITC-69 Gross/Net Tonnage (which uses a logarithmic formula on total enclosed volume), Suez Canal Net Tonnage (SCNT) is calculated from the actual measured volume of cargo-carrying spaces (1 ton = 100 cu. ft.) with specific deductions for crew and navigation spaces. Panama Canal Universal Measurement System (PC/UMS) Net Tonnage applies a specific mathematical formula to total vessel volume plus maximum container capacity on deck."
   },
   {
     "s": 1,
-    "q": "Differentiate between an IMO number and an MMSI number, and explain where each is used."
+    "q": "Differentiate between an IMO number and an MMSI number, and explain where each is used.",
+    "a": "An IMO number is a permanent 7-digit unique hull identification number assigned to a ship (≥100 GT) for its entire lifetime regardless of flag or name changes, used on statutory certificates and hull markings. An MMSI (Maritime Mobile Service Identity) is a 9-digit radio station number assigned by the current Flag State (first 3 digits are the MID country code) used for GMDSS DSC, AIS, EPIRB, and VHF/MF/HF digital communications."
   },
   {
     "s": 1,
-    "q": "Explain the working principle of an Oily Water Separator (OWS), its alarms/trips, how to test the 3-way valve, and whether it can be run in port."
+    "q": "Explain the working principle of an Oily Water Separator (OWS), its alarms/trips, how to test the 3-way valve, and whether it can be run in port.",
+    "a": "An OWS separates oil from bilge water using gravity separation in the first stage followed by coalescer plates/filters in the second stage, discharging water with <15 ppm oil overboard. If oil exceeds 15 ppm, the 15 ppm bilge alarm triggers an audio-visual alarm, logs the event, and switches the 3-way solenoid valve to recirculate effluent back to the bilge tank; this is tested by pressing the test button or injecting fresh water/test fluid into the sample cell. Running OWS in port is generally prohibited by local port regulations even if effluent is <15 ppm."
   },
   {
     "s": 1,
-    "q": "What are the SOLAS markings and maintenance checks required for a lifebuoy?"
+    "q": "What are the SOLAS markings and maintenance checks required for a lifebuoy?",
+    "a": "Every lifebuoy must be marked in block capitals with the ship's name and port of registry, fitted with grablines and retro-reflective tape, and weigh ≥2.5 kg (≥4 kg if attached to a self-activating smoke/light signal). Weekly/monthly checks verify buoyant material integrity, grabline condition, expiry dates of MOB smoke/light signals, and ensure quick-release bridge chutes are unlashed and free to float."
   },
   {
     "s": 1,
-    "q": "What are the SOLAS regulations for rescue boats, limit switches on lifeboat davits, and approval markings on a lifeboat?"
+    "q": "What are the SOLAS regulations for rescue boats, limit switches on lifeboat davits, and approval markings on a lifeboat?",
+    "a": "A rescue boat must be capable of maneuvering at ≥6 knots for 4 hours, carry 5 seated persons plus 1 lying on a stretcher, and be launched within 5 minutes. Lifeboat davits have upper limit switches that cut power to the hoisting winch motor before the davit arms hit the mechanical stops during recovery. Lifeboats must display the ship's name, port of registry, call sign/IMO number, max person capacity, dimensions, and SOLAS/Class approval markings."
   },
   {
     "s": 1,
-    "q": "What STCW courses and certification regulations apply to seafarers?"
+    "q": "What STCW courses and certification regulations apply to seafarers?",
+    "a": "Under the STCW Convention (as amended in Manila 2010), all seafarers must complete Basic Safety Training (PST, FPFF, EFA, PSSR) and Security Awareness/DSD, while officers require CoC-level courses (AFF, PSCRB, MFA, ERS/ECDIS) and tanker endorsements where applicable. Certificates of Competency (CoC) and proficiency courses (PST, FPFF, AFF, PSCRB) must be revalidated every 5 years with proof of sea service or refresher training."
   },
   {
     "s": 1,
-    "q": "What are the deck mountings on a cargo tank, and explain the use of PV valves, PV breakers, and mast risers?"
+    "q": "What are the deck mountings on a cargo tank, and explain the use of PV valves, PV breakers, and mast risers?",
+    "a": "Cargo tank deck mountings include the inert gas branch line with isolating valve, high-velocity P/V valve, ullage/UTI vapor lock ports, tank cleaning hatches, and high-level/overfill alarm sensors. High-velocity P/V valves automatically relieve excess cargo tank pressure or vacuum during loading, discharging, and thermal breathing. A liquid-filled P/V breaker acts as a secondary fail-safe device on the IG main to prevent structural tank over-pressurization or collapse, while the mast riser vents displaced cargo vapors safely high above the deck."
   },
   {
     "s": 1,
-    "q": "Explain the Ballast Water Management Convention D-1 and D-2 standards."
+    "q": "Explain the Ballast Water Management Convention D-1 and D-2 standards.",
+    "a": "Regulation D-1 is the ballast water exchange standard, requiring ships to exchange at least 95% of ballast volume in deep open ocean (>200 nm from land and >200 m depth) using sequential, flow-through, or dilution methods. Regulation D-2 is the biological treatment performance standard, limiting viable organisms in discharged ballast water to <10 per m³ (for organisms ≥50 µm) and <10 per mL (for organisms 10–50 µm), along with strict limits on indicator microbes."
   },
   {
     "s": 1,
-    "q": "Explain MARPOL Annex IV (Sewage) regulations and the working principle, chambers, and tests of a Sewage Treatment Plant (STP)."
+    "q": "Explain MARPOL Annex IV (Sewage) regulations and the working principle, chambers, and tests of a Sewage Treatment Plant (STP).",
+    "a": "Under MARPOL Annex IV, untreated sewage may only be discharged >12 nm from nearest land at ≥4 knots, whereas comminuted/disinfected sewage is permitted >3 nm out, and treated effluent from an approved STP can be discharged anywhere outside Special Areas. A biological STP comprises an aeration chamber (aerobic bacteria break down organic waste), settling chamber (sludge settles and recirculates), and chlorination/UV disinfection chamber. Effluent tests verify residual chlorine (0.5–1.5 ppm), biological oxygen demand (BOD <25 mg/L), total suspended solids (TSS <35 mg/L), and coliform count (<100/100 mL)."
   },
   {
     "s": 1,
-    "q": "Explain the anchor chain handling mechanism and the parts of an anchor chain."
+    "q": "Explain the anchor chain handling mechanism and the parts of an anchor chain.",
+    "a": "The windlass gypsy wheel engages the chain links during heaving/lowering, passing the chain through the bow stopper, hawse pipe (with wash-down nozzles), and spurling pipe into the chain locker, where the bitter end is secured via a quick-release slip hook. An anchor chain consists of an anchor shackle, swivel piece, enlarged links, open links, stud-link common links (the stud increases strength by ~20% and prevents kinking), and detachable Kenter joining shackles painted red/white every 27.5 meters (1 shackle)."
   },
   {
     "s": 2,
-    "q": "What is the type of main engine on your last ship, what do MAN B&W and ME-C stand for, and what are the advantages of ME engines over MC engines?"
+    "q": "What is the type of main engine on your last ship, what do MAN B&W and ME-C stand for, and what are the advantages of ME engines over MC engines?",
+    "a": "For example, an electronically controlled, 2-stroke, single-acting, crosshead, turbocharged, reversible marine diesel engine (such as Hyundai-MAN B&W 6G60ME-C9.5), where MAN stands for Maschinenfabrik Augsburg-Nürnberg, B&W for Burmeister & Wain, M for Marine, E for Electronic, and C for Compact. Compared to camshaft-driven MC engines, ME engines replace the mechanical camshaft, chain drive, and jerk fuel pumps with hydraulic-electronic fuel injection (ELFI) and exhaust valve actuation (ELVA), delivering lower specific fuel oil consumption (SFOC), smokeless low-load operation, variable injection timing, and easier cylinder balancing."
   },
   {
     "s": 2,
-    "q": "Can a main engine run without a turbocharger, at what speed/load with auxiliary blowers, and what precautions are required?"
+    "q": "Can a main engine run without a turbocharger, at what speed/load with auxiliary blowers, and what precautions are required?",
+    "a": "Yes, a 2-stroke main engine can operate in an emergency without a turbocharger by fitting the rotor locking device (or removing the rotor and blanking the casing/oil lines) and running both electrically driven auxiliary blowers continuously. Because scavenge air supply is limited, engine load and RPM must be strictly restricted to approximately 25–40% of MCR (dead slow to slow ahead) while closely monitoring exhaust gas temperatures, cooling water temperatures, and cylinder lubrication."
   },
   {
     "s": 2,
-    "q": "Can a main engine run without a governor?"
+    "q": "Can a main engine run without a governor?",
+    "a": "Yes, in an emergency, a main engine can be operated manually from the Engine Control Room (ECR) or local emergency maneuvering stand by directly controlling the fuel index/VIT actuator linkage. However, because automatic overspeed protection via the governor is lost, an engineer must continuously stand by the throttle to prevent engine racing in rough weather and ensure the independent mechanical/electronic overspeed trip remains active."
   },
   {
     "s": 2,
-    "q": "What are the different types of boiler safety valves, how many safety valves and easing gears are fitted, and how does a safety valve work?"
+    "q": "What are the different types of boiler safety valves, how many safety valves and easing gears are fitted, and how does a safety valve work?",
+    "a": "Common marine boiler safety valves include the standard high-lift, improved high-lift, and full-bore (full-lift) spring-loaded safety valves. SOLAS requires at least two independent safety valves on every main/auxiliary boiler (one may be fitted on small domestic boilers), each connected to manual easing gear operable from the engine room floor plate. When steam pressure overcomes the calibrated spring force, the valve lifts slightly, exposing an outer lip/huddling chamber that creates an extra upward pop force for full lift and rapid pressure relief."
   },
   {
     "s": 2,
-    "q": "Where is the thrust bearing located in main and auxiliary engines, and what is its function?"
+    "q": "Where is the thrust bearing located in main and auxiliary engines, and what is its function?",
+    "a": "In a 2-stroke main engine, the Michell tilting-pad thrust bearing is housed inside the aft-most section of the engine bedplate (or in a separate thrust block immediately aft of the flywheel) to transmit axial propeller thrust directly to the ship's hull structure. In a 4-stroke auxiliary engine, the thrust bearing consists of semicircular white-metal thrust washers/flanges fitted on either side of one designated main bearing journal (usually near the flywheel end) to locate the crankshaft axially."
   },
   {
     "s": 2,
-    "q": "What is Mean Effective Pressure (MEP), and state the indicator power formula with an explanation of each term?"
+    "q": "What is Mean Effective Pressure (MEP), and state the indicator power formula with an explanation of each term?",
+    "a": "Mean Effective Pressure (MEP) is the theoretical constant average gas pressure acting on the piston crown throughout the power stroke that would produce the same net work per cycle as the actual varying cylinder pressure. Indicated Power is given by IP = (P_m × L × A × n × k) ÷ 60 (in kW), where P_m is Indicated Mean Effective Pressure (kPa), L is piston stroke (m), A is piston cross-sectional area (m²), n is power strokes per minute (RPM for 2-stroke, RPM/2 for 4-stroke), and k is the number of cylinders."
   },
   {
     "s": 2,
-    "q": "Explain cavitation and NPSH in centrifugal pumps and propellers, its effects, and how to prevent it."
+    "q": "Explain cavitation and NPSH in centrifugal pumps and propellers, its effects, and how to prevent it.",
+    "a": "Cavitation occurs when local liquid pressure drops below its vapor pressure at operating temperature, forming vapor bubbles that violently implode when moving into higher-pressure zones. It causes pitting/erosion on impeller vanes and propeller blades, heavy vibration, noise, and loss of discharge head. It is prevented by maintaining Available Net Positive Suction Head (NPSHa) well above Required NPSH (NPSHr) through flooded suction, minimal suction pipe friction, lower liquid temperature, and throttling discharge rather than suction."
   },
   {
     "s": 2,
-    "q": "What is a paring disc in a purifier, and how does it work?"
+    "q": "What is a paring disc in a purifier, and how does it work?",
+    "a": "A paring disc (centripetal pump) is a stationary hollow impeller disc located inside the rotating paring chamber at the top of a modern purifier bowl. As the cleaned oil or separated water rotates with the bowl at high speed, the stationary paring disc scoops into the spinning liquid ring, converting its rotational kinetic energy into discharge pressure (typically 1.5–3 bar) without needing an external discharge pump."
   },
   {
     "s": 2,
-    "q": "What are the causes, types, indications, and actions for a scavenge fire?"
+    "q": "What are the causes, types, indications, and actions for a scavenge fire?",
+    "a": "Scavenge fires occur when unburned cylinder oil and fuel sludge accumulating in the scavenge space ignite due to blow-by past worn/broken piston rings or early exhaust opening. Indications include a sudden rise in scavenge space and exhaust temperatures, turbocharger surging/sparks, black smoke, and actuation of scavenge drain/relief valves. Actions: slow down the engine immediately, cut off fuel to the affected unit, increase cylinder lubrication on that unit, close scavenge drains, keep all scavenge doors strictly closed, and release fixed scavenge CO2/steam/water mist if the fire persists."
   },
   {
     "s": 2,
-    "q": "Explain the reversing mechanism and procedure for a 2-stroke marine diesel engine."
+    "q": "Explain the reversing mechanism and procedure for a 2-stroke marine diesel engine.",
+    "a": "To reverse a 2-stroke engine, fuel is cut off, the engine is slowed/stopped (using air braking if needed), and the starting air distributor shifts to the astern cam/solenoid sequence. On camshaft-based MC engines, lost-motion couplings or shifting rollers alter fuel cam timing by the required astern angle (while symmetrical exhaust cams stay unchanged or shift hydraulically), whereas on ME engines, the ECU electronically alters the starting air, fuel injection, and exhaust valve timing maps immediately."
   },
   {
     "s": 2,
-    "q": "What are the different types of oil burners used in marine boilers, and how is the boiler air-fuel ratio maintained?"
+    "q": "What are the different types of oil burners used in marine boilers, and how is the boiler air-fuel ratio maintained?",
+    "a": "Marine boilers commonly use pressure-jet (mechanical atomizing), rotary-cup, and steam- or air-assisted atomizing oil burners. The air-fuel ratio is automatically maintained by a modulating combustion controller (cam-linkage or electronic PLC) that synchronizes the forced-draft fan air damper position with the fuel oil metering valve based on steam pressure demand, ensuring complete combustion without black smoke or excess oxygen."
   },
   {
     "s": 2,
-    "q": "How is power generated in the main engine and transmitted to the propeller shaft?"
+    "q": "How is power generated in the main engine and transmitted to the propeller shaft?",
+    "a": "Chemical energy of injected fuel is converted into thermal and gas pressure energy during combustion, pushing the piston downward to generate reciprocating force. This force transfers through the piston rod and crosshead to the connecting rod, converting reciprocating motion into rotational torque at the crankshaft, which passes through the thrust shaft, intermediate shaft(s), and stern tube tailshaft to drive the propeller."
   },
   {
     "s": 2,
-    "q": "List all essential boiler mountings and their functions."
+    "q": "List all essential boiler mountings and their functions.",
+    "a": "Essential boiler mountings include two safety valves (overpressure protection), main steam stop valve (isolates steam supply), two water level gauge glasses (visual water level check), main and auxiliary feed check valves (prevent backflow), pressure gauge connection, air vent cock (releases air during raising steam/draining), scum blow-down valve (removes floating oil/impurities), and bottom blow-down valve (drains sludge and controls TDS)."
   },
   {
     "s": 2,
-    "q": "Compare single-stage and multi-stage air compressors, explain their working principle, why multi-staging and intercoolers are used, and define volumetric efficiency."
+    "q": "Compare single-stage and multi-stage air compressors, explain their working principle, why multi-staging and intercoolers are used, and define volumetric efficiency.",
+    "a": "A single-stage compressor compresses air from atmospheric to final pressure in one cylinder, whereas a multi-stage compressor divides compression across 2 or 3 stages with intercoolers in between. Multi-staging with intercooling cools the air back toward ambient temperature between stages, reducing compression work (approaching isothermal compression), preventing lube oil carbonization/explosion from high discharge temperatures, and improving volumetric efficiency (ratio of actual free air delivered to swept cylinder volume) by reducing clearance air re-expansion."
   },
   {
     "s": 2,
-    "q": "Explain the working principle, parts, and priming requirement of a centrifugal pump, and how pressure is developed."
+    "q": "Explain the working principle, parts, and priming requirement of a centrifugal pump, and how pressure is developed.",
+    "a": "A centrifugal pump consists of an impeller rotating inside a volute casing, shaft, wear rings, bearings, and mechanical seal/gland packing. As the impeller spins, centrifugal force throws liquid outward from the eye to the periphery, imparting high velocity (kinetic energy) which the expanding volute casing converts into static discharge pressure. Because centrifugal pumps cannot pump air effectively (air density is ~800 times lower than water), priming is required to displace air with liquid before starting."
   },
   {
     "s": 2,
-    "q": "Explain the working principle of a Fresh Water Generator (FWG), why vacuum is maintained (beyond lowering boiling point), and why titanium plates are used instead of stainless steel."
+    "q": "Explain the working principle of a Fresh Water Generator (FWG), why vacuum is maintained (beyond lowering boiling point), and why titanium plates are used instead of stainless steel.",
+    "a": "An FWG uses main engine jacket cooling water (75–85°C) to evaporate seawater under high vacuum (~90–93% vacuum, boiling at ~40–45°C), after which the vapor passes through a demister and condenses on seawater-cooled condenser plates into distillate (<10 ppm salinity). Beyond lowering boiling temperature to utilize waste heat, high vacuum reduces scale formation (calcium carbonate/sulfate precipitation) and deaerates the distillate. Titanium plates are used instead of stainless steel because titanium is completely immune to chloride pitting and crevice corrosion in hot seawater."
   },
   {
     "s": 2,
-    "q": "What materials are used for marine engine pistons and main bearing layers, and what are their desirable properties?"
+    "q": "What materials are used for marine engine pistons and main bearing layers, and what are their desirable properties?",
+    "a": "2-stroke piston crowns are forged from heat- and creep-resistant chromium-molybdenum alloy steel (with Inconel cladding on top for high-temperature corrosion resistance) bolted to a cast iron skirt, while 4-stroke pistons use forged steel crowns with aluminum-silicon alloy skirts. Main bearing shells use a steel backing lined with a tri-metal overlay (copper-lead/aluminum-tin lining, nickel barrier, and lead-tin-copper flash), providing high fatigue strength, embeddability for dirt particles, conformability, and low friction."
   },
   {
     "s": 2,
-    "q": "What are the types of scavenging in 2-stroke engines, and which one is the most efficient?"
+    "q": "What are the types of scavenging in 2-stroke engines, and which one is the most efficient?",
+    "a": "The three types of scavenging in 2-stroke marine engines are cross scavenging, loop scavenging, and uniflow scavenging. Uniflow scavenging—where fresh scavenge air enters tangentially through bottom liner ports and pushes exhaust gases straight upward through a hydraulically operated central exhaust valve in the cylinder cover—is the most efficient because it prevents air-exhaust mixing and allows higher stroke-to-bore ratios."
   },
   {
     "s": 2,
-    "q": "What are the types of turbochargers, how do they work, and how are wet and dry turbocharger washing carried out?"
+    "q": "What are the types of turbochargers, how do they work, and how are wet and dry turbocharger washing carried out?",
+    "a": "Marine engines use constant-pressure (most common on modern 2-stroke engines via a common exhaust receiver) or pulse-type turbochargers, where exhaust gas expands across an axial/radial turbine wheel coupled on a common shaft to a centrifugal air compressor. Dry cleaning injects crushed walnut shells or activated charcoal into the turbine inlet at high load to mechanically scour soot, whereas wet washing injects fresh water into the compressor at normal load and sprays atomized water into the turbine at reduced load (~20–30% MCR, gas temp <320°C) to dissolve deposits without thermal shock."
   },
   {
     "s": 2,
-    "q": "List the boiler water tests carried out onboard, explain the significance of each test, and state the chloride limits."
+    "q": "List the boiler water tests carried out onboard, explain the significance of each test, and state the chloride limits.",
+    "a": "Routine boiler water tests include Phenolphthalein (P) and Total (M) Alkalinity (prevents acidic corrosion and caustic embrittlement), Chloride test (detects condenser seawater leakage; limit typically <50–100 ppm for low-pressure auxiliary boilers and <20–30 ppm for water-tube boilers), Phosphate reserve (precipitates hardness salts as soft sludge), Hydrazine/DEHA (measures dissolved oxygen scavenger), and Conductivity/TDS (controls foaming and priming)."
   },
   {
     "s": 2,
-    "q": "What are the essential properties of lubricating oil, which oil has a higher TBN, and what is the difference between main engine system oil, cylinder oil, and auxiliary engine lube oil?"
+    "q": "What are the essential properties of lubricating oil, which oil has a higher TBN, and what is the difference between main engine system oil, cylinder oil, and auxiliary engine lube oil?",
+    "a": "Essential lube oil properties include proper viscosity index, thermal/oxidation stability, detergency/dispersancy, demulsibility (water separation), and Total Base Number (TBN) to neutralize combustion acids. 2-stroke cylinder oil has the highest TBN (40–100 BN depending on fuel sulphur) because it is lost once-through neutralizing sulfuric acid on liner walls; main engine system oil is a low-TBN (5–8 BN) rust-and-oxidation inhibited oil for crankcase bearings and piston cooling, while 4-stroke trunk-piston auxiliary engine oil has medium TBN (12–30 BN) with high detergency to handle combustion soot."
   },
   {
     "s": 2,
-    "q": "Define latent heat of vaporization."
+    "q": "Define latent heat of vaporization.",
+    "a": "Latent heat of vaporization is the amount of heat energy required to change a unit mass of liquid completely into vapor at its boiling point without any change in temperature. For example, water at 100°C and 1 atm absorbs 2,257 kJ/kg of latent heat to become dry saturated steam at 100°C, which makes steam an exceptionally efficient heat-transfer medium in marine boilers and heaters."
   },
   {
     "s": 2,
-    "q": "What is the purpose of a reduction gear, why is a gear drive used in auxiliary engines, and what are the advantages of a chain drive in main engines?"
+    "q": "What is the purpose of a reduction gear, why is a gear drive used in auxiliary engines, and what are the advantages of a chain drive in main engines?",
+    "a": "A reduction gear steps down high engine/turbine RPM to low, hydrodynamically efficient propeller RPM (typically 80–120 RPM) while multiplying output torque. Auxiliary engines use compact, rigid gear trains to drive the camshaft, lube oil pump, and cooling water pumps at precise timing without stretch. On camshaft-driven 2-stroke main engines, roller chain drives are preferred over huge gear wheels because they absorb crankshaft bending/axial deflections, accommodate long center distances between crankshaft and camshaft, and allow easy tension adjustment."
   },
   {
     "s": 2,
-    "q": "At what crank angle/point is cylinder lubricating oil injected in a 2-stroke engine, and how do cylinder lubrication systems differ between ME and AE?"
+    "q": "At what crank angle/point is cylinder lubricating oil injected in a 2-stroke engine, and how do cylinder lubrication systems differ between ME and AE?",
+    "a": "In modern electronically controlled 2-stroke engines (such as MAN Alpha Lubricators), cylinder oil is injected directly onto the piston ring pack during the upward compression stroke (around 60°–120° before TDC) so the rings spread the oil evenly across the upper liner before combustion. In a 2-stroke ME engine, dedicated cylinder oil is metered separately by electronic quills and burned/drained to the stuffing box, whereas a 4-stroke auxiliary engine uses splash and oil-control rings from the common crankcase sump without separate cylinder oil."
   },
   {
     "s": 2,
-    "q": "Explain the working principle of a purifier, the difference between a purifier and a clarifier, how desludging takes place, and the role of the gravity disc."
+    "q": "Explain the working principle of a purifier, the difference between a purifier and a clarifier, how desludging takes place, and the role of the gravity disc.",
+    "a": "A centrifugal purifier separates water and solid sludge from oil at ~7,000–10,000 RPM based on density differences; a purifier has two liquid outlets (oil and water) using a water seal and gravity disc, whereas a clarifier has only one liquid outlet (for dry oil with solid impurities) using a blank dam ring. The gravity disc's inner diameter sets the radial position of the oil-water interface (e-line) inside the bowl stack. During desludging, feed closes, displacement water enters, and operating water under the sliding bowl bottom is drained so centrifugal pressure forces the bowl open momentarily to eject accumulated sludge."
   },
   {
     "s": 2,
-    "q": "What are the different types of marine boilers?"
+    "q": "What are the different types of marine boilers?",
+    "a": "Marine boilers are broadly classified into fire-tube (smoke-tube) boilers, water-tube boilers, and composite/exhaust gas economizer boilers. Auxiliary motor ships commonly use vertical cylindrical smoke-tube boilers (like Cochran), composite oil/exhaust-gas boilers, or auxiliary water-tube boilers (like Mitsubishi MAC/Aalborg), while steam-turbine LNG carriers use high-pressure D-type membrane-wall water-tube main boilers."
   },
   {
     "s": 2,
-    "q": "What is boiler blow-back, what causes it, and how do you prevent it?"
+    "q": "What is boiler blow-back, what causes it, and how do you prevent it?",
+    "a": "Boiler blow-back (furnace flashback) is the sudden explosive ignition of accumulated unburned fuel oil vapors inside the furnace, blowing flames and hot gases back through the burner front into the engine room. It is caused by inadequate pre-purging, leaking fuel solenoid valves, low fuel temperature/poor atomization, delayed ignition spark, or insufficient combustion air. It is prevented by ensuring full furnace air pre-purging before ignition, keeping fuel heaters/tips clean, and never standing directly in front of the burner sight glass during light-off."
   },
   {
     "s": 2,
-    "q": "List all boiler safeties, alarms, and trips."
+    "q": "List all boiler safeties, alarms, and trips.",
+    "a": "Key boiler safeties include two spring-loaded safety valves, high/low water level alarms, and an independent extra-low water level burner trip. Combustion safeties include flame failure photocell trip, forced-draft fan failure trip, low fuel oil pressure/temperature trips, high steam pressure burner cut-out, and mandatory pre-purge/post-purge timers."
   },
   {
     "s": 2,
-    "q": "What is the significance of a cascade/hotwell tank, why is it maintained at around 80°C, and how do you detect and remove oil from its upper layer?"
+    "q": "What is the significance of a cascade/hotwell tank, why is it maintained at around 80°C, and how do you detect and remove oil from its upper layer?",
+    "a": "The cascade tank collects returning steam drains/condensate, separates trace oil using baffle/coalescer compartments, filters impurities, and serves as the suction reservoir for boiler feed pumps. It is maintained around 80°C to reduce dissolved oxygen solubility (preventing boiler pitting corrosion) and avoid thermal shock to the boiler drum without causing feed pump cavitation. Oil contamination is detected visually via the observation sight glass or oil-in-water detector, and removed by skimming through the top scum/overflow valve to the bilge/sludge tank."
   },
   {
     "s": 2,
-    "q": "What is a steam trap, how does it work, and what is its significance?"
+    "q": "What is a steam trap, how does it work, and what is its significance?",
+    "a": "A steam trap is an automatic valve installed at the outlet of steam heaters and tracing lines that discharges condensed water and non-condensable air while trapping live steam inside the heat exchanger. Depending on type—thermodynamic (disc), thermostatic (bellows/bimetal), or mechanical (inverted bucket/ball float)—it opens when cooler, denser condensate collects and closes as soon as hot, high-velocity live steam arrives, preventing water hammer and maximizing latent heat transfer."
   },
   {
     "s": 2,
-    "q": "What are the advantages of a hydrophore system, why is compressed air charged into it, and what is the step-by-step charging sequence?"
+    "q": "What are the advantages of a hydrophore system, why is compressed air charged into it, and what is the step-by-step charging sequence?",
+    "a": "A hydrophore system supplies pressurized fresh/sanitary water throughout the ship without requiring high gravity tanks on the upper deck, and prevents rapid pump short-cycling by storing pressurized energy. Compressed air acts as an elastic cushion above the water (maintaining cut-in/cut-out pressure around 3–5 bar). To charge it: switch the pump to manual, drain water down to ~1/3 to 1/2 glass level, admit service air slowly until pressure reaches ~3–3.5 bar, close the air valve, and run the pump to restore the 2/3 water level at cut-out pressure (~4.5–5 bar)."
   },
   {
     "s": 2,
-    "q": "How is a Fresh Water Generator prepared for survey?"
+    "q": "How is a Fresh Water Generator prepared for survey?",
+    "a": "Shut down and electrically isolate the feed/ejector and distillate pumps, close seawater and jacket water isolating valves, and allow the shell to cool before draining. Open the front cover, clean and pressure-test the titanium evaporator and condenser plate packs, inspect the shell internal epoxy coating and sacrificial anodes, verify the demister mesh and relief valve/vacuum gauge calibration, and close up for a vacuum tightness and operational salinity test in front of the Class surveyor."
   },
   {
     "s": 2,
-    "q": "Explain main engine and auxiliary engine nomenclature."
+    "q": "Explain main engine and auxiliary engine nomenclature.",
+    "a": "In a main engine designation like 6G60ME-C9.5, '6' is the number of cylinders, 'G' stands for Green ultra-long stroke, '60' is the cylinder bore in cm (600 mm), 'ME' means electronically controlled, 'C' means compact, and '9.5' is the Mark/design version. For an auxiliary engine like Yanmar 6EY22ALW, '6' is cylinder count, 'EY' is the engine series, '22' is cylinder bore in cm (220 mm), 'A' is design generation, 'L' indicates inline configuration, and 'W' denotes marine auxiliary application."
   },
   {
     "s": 2,
-    "q": "Explain the hydraulic/pneumatic operation of a main engine exhaust valve."
+    "q": "Explain the hydraulic/pneumatic operation of a main engine exhaust valve.",
+    "a": "On modern 2-stroke engines, the exhaust valve is opened by high-pressure hydraulic oil (supplied via an exhaust valve actuator driven by the camshaft or electronic ELVA valve) acting on top of the hydraulic actuator piston. Once hydraulic pressure releases, compressed air (~7 bar) trapped underneath the air spring piston smoothly pushes the exhaust valve spindle back onto its seat without valve bounce, while wing vanes rotate the valve slightly on each stroke."
   },
   {
     "s": 2,
-    "q": "Explain the working principle of a Thermostatic Expansion Valve (TXV/TEV)."
+    "q": "Explain the working principle of a Thermostatic Expansion Valve (TXV/TEV).",
+    "a": "A TXV meters liquid refrigerant into the evaporator coil while maintaining a constant superheat at the evaporator outlet. It balances three forces: the temperature-sensing bulb pressure (clamped to the evaporator suction line) pushing the diaphragm open, opposed by evaporator pressure plus the adjustable superheat spring pushing the needle valve closed so only dry superheated vapor reaches the compressor."
   },
   {
     "s": 2,
-    "q": "Explain the step-by-step procedure for starting an auxiliary generator."
+    "q": "Explain the step-by-step procedure for starting an auxiliary generator.",
+    "a": "Check sump lube oil level, jacket cooling water level/temperature, fuel valve lineup, and starting air bottle pressure (>20–25 bar); engage and disengage the turning gear after turning the flywheel with indicator cocks open to blow out moisture. Close indicator cocks, start pre-lubrication pump, verify local/remote switch position, start the engine, check lube oil pressure, cooling temperatures, and frequency/voltage (60 Hz / 440 V), then synchronize and close the ACB onto the Main Switchboard."
   },
   {
     "s": 2,
-    "q": "Differentiate between a 4-ram hydraulic steering gear and a rotary vane steering gear, and explain what hydraulic lock is."
+    "q": "Differentiate between a 4-ram hydraulic steering gear and a rotary vane steering gear, and explain what hydraulic lock is.",
+    "a": "A 4-ram steering gear uses two pairs of opposed linear hydraulic cylinders acting on a Rapson slide crosshead to convert linear ram force into tiller torque, whereas a rotary vane steering gear uses fixed vanes in a stator housing and moving vanes on the rudder stock hub to generate pure rotational torque directly in a much smaller footprint. Hydraulic lock occurs when oil is trapped inside a closed hydraulic cylinder circuit (due to a stuck directional valve or closed isolating valve), preventing any movement of the rudder rams."
   },
   {
     "s": 2,
-    "q": "List the important fuel oil properties, how viscosity is set during bunkering, and the uses of settling and service tanks."
+    "q": "List the important fuel oil properties, how viscosity is set during bunkering, and the uses of settling and service tanks.",
+    "a": "Key fuel oil properties include viscosity (cSt at 50°C), density (kg/m³ at 15°C), sulphur content (%), flash point (>60°C per SOLAS), pour point, CCAI (ignition quality), water content, and cat fines (Al+Si <60 ppm). During bunkering, viscosity grade (e.g., RMG 380) is specified in the charter party/BDN based on engine and heater design, and onboard viscosity controllers automatically adjust fuel heater steam to maintain 12–15 cSt at the injectors. Settling tanks allow gravity separation of water and coarse sludge at ~50–60°C before purification, while service tanks hold at least 8 hours of purified, ready-to-burn fuel."
   },
   {
     "s": 2,
-    "q": "Differentiate between 2-stroke and 4-stroke marine diesel engines."
+    "q": "Differentiate between 2-stroke and 4-stroke marine diesel engines.",
+    "a": "A 2-stroke engine completes one power cycle in every crankshaft revolution (2 piston strokes), runs at low speed (70–120 RPM) directly coupled to the propeller, uses crosshead construction with a diaphragm stuffing box, and has higher thermal efficiency (~50%+). A 4-stroke engine requires two revolutions (4 strokes) per power cycle, runs at medium/high speed (500–1,000 RPM) via reduction gears or generators, uses trunk pistons without crossheads, and relies on poppet inlet and exhaust valves."
   },
   {
     "s": 2,
-    "q": "What are the different main engine ratings (MCR, CSR, etc.)?"
+    "q": "What are the different main engine ratings (MCR, CSR, etc.)?",
+    "a": "MCR (Maximum Continuous Rating) is the maximum brake power an engine can safely deliver continuously at rated RPM under specified ambient conditions (100% power). CSR (Continuous Service Rating) or NCR (Normal Continuous Rating) is the recommended economical service power (typically 80–90% of MCR) at which the ship normally operates with optimal SFOC and sea margin."
   },
   {
     "s": 2,
-    "q": "Why is the main engine exhaust manifold temperature higher or lower than individual cylinder exhaust temperatures?"
+    "q": "Why is the main engine exhaust manifold temperature higher or lower than individual cylinder exhaust temperatures?",
+    "a": "On a constant-pressure turbocharged engine, the exhaust receiver temperature can read slightly higher than individual cylinder outlets because kinetic velocity energy of exhaust pulses slows down and converts back into static thermal energy (stagnation temperature) inside the large receiver, plus overlap from hot blow-down gases. Conversely, if individual cylinder thermocouples sit closer to the hot exhaust valve before heat dissipation or if manifold insulation/air cooling occurs, individual readings may appear higher."
   },
   {
     "s": 2,
-    "q": "What is the function of a fuel pump puncture valve?"
+    "q": "What is the function of a fuel pump puncture valve?",
+    "a": "A fuel pump puncture valve is a spring-loaded safety/cut-out piston mounted at the top of a jerk-type fuel injection pump barrel. When activated by the overspeed trip, emergency stop, or individual cylinder cut-out solenoid, control air pushes the puncture pin down to hold the suction/spill port open, bypassing high-pressure fuel back to the suction gallery so no fuel is injected into that cylinder."
   },
   {
     "s": 2,
-    "q": "Explain the working principle of an LPG cargo reliquefaction plant and normal cargo tank pressures."
+    "q": "Explain the working principle of an LPG cargo reliquefaction plant and normal cargo tank pressures.",
+    "a": "In a direct LPG reliquefaction plant, boil-off cargo vapor from the top of the cargo tank is drawn by a multi-stage oil-free compressor, compressed to a higher pressure, condensed back into liquid inside a seawater-cooled condenser, and returned to the tank through an expansion valve. Fully refrigerated LPG tanks operate near atmospheric pressure (around 0.05 to 0.25 bar gauge at -42°C to -48°C), whereas semi-pressurized LPG tanks operate up to 5–8 bar gauge."
   },
   {
     "s": 2,
-    "q": "What are the typical firing orders for main engines and auxiliary engines?"
+    "q": "What are the typical firing orders for main engines and auxiliary engines?",
+    "a": "Firing orders are selected to balance primary and secondary inertia forces/couples and minimize torsional vibrations; for a 6-cylinder 2-stroke main engine, common firing orders are 1-5-3-4-2-6 or 1-6-2-4-3-5. For a 6-cylinder 4-stroke auxiliary engine, standard firing orders are 1-5-3-6-2-4 or 1-4-2-6-3-5."
   },
   {
     "s": 2,
-    "q": "What jacket cooling water tests are carried out onboard, and what action do you take if nitrite levels are low?"
+    "q": "What jacket cooling water tests are carried out onboard, and what action do you take if nitrite levels are low?",
+    "a": "Jacket cooling water is tested weekly for pH (8.3–10.0), Nitrite concentration (typically 1,000–2,400 ppm as an anodic corrosion inhibitor), Chloride content (<50 ppm to check for seawater cooler leaks), and total hardness. If nitrite levels fall below the manufacturer's minimum limit, add the calculated dose of liquid nitrite-borate corrosion inhibitor directly into the expansion tank and re-test after 24 hours of circulation."
   },
   {
     "s": 2,
-    "q": "Differentiate between an ejector and an eductor, and explain what causes an ejector pump to fail to create vacuum."
+    "q": "Differentiate between an ejector and an eductor, and explain what causes an ejector pump to fail to create vacuum.",
+    "a": "Both operate on the Venturi principle where a high-velocity motive fluid passes through a converging nozzle to create a low-pressure suction zone, but an ejector uses a gas/vapor motive fluid (such as air or steam) to pump gases/air, whereas an eductor uses a high-pressure liquid (seawater) to pump liquids or slurries (like bilges/ballast stripping). An ejector fails to create vacuum if the motive water/steam pressure is too low, the nozzle is eroded or choked with scale/debris, the discharge backpressure is too high, or air leaks into the suction line."
   },
   {
     "s": 2,
-    "q": "Explain marine hydraulic systems and hydraulic deck machinery."
+    "q": "Explain marine hydraulic systems and hydraulic deck machinery.",
+    "a": "Marine hydraulic systems transmit power using pressurized mineral hydraulic oil via positive-displacement pumps (axial piston or vane pumps), directional/pressure control valves, accumulators, and actuators. On deck, high-pressure (200–350 bar) or medium-pressure electro-hydraulic power packs drive windlasses, mooring winches, cargo cranes, and hatch covers, offering high torque at low speeds, smooth stepless control, and inherent overload relief protection."
   },
   {
     "s": 2,
-    "q": "Explain the working principle of plate-type heat exchangers compared to shell-and-tube heat exchangers."
+    "q": "Explain the working principle of plate-type heat exchangers compared to shell-and-tube heat exchangers.",
+    "a": "A plate-type heat exchanger consists of thin corrugated titanium or stainless steel plates clamped together with nitrile/EPDM gaskets so hot and cold fluids flow counter-currently through alternate narrow channels, generating high turbulence and ~3–5 times higher heat transfer efficiency in a compact space. Shell-and-tube coolers pass one fluid through a bundle of tubes inside a cylindrical shell with baffles; while bulkier and less thermally efficient, they handle much higher pressures and temperatures without gasket failure."
   },
   {
     "s": 2,
-    "q": "What are the different types of main engine vibration dampers (axial and torsional), and how is engine vibration reduced?"
+    "q": "What are the different types of main engine vibration dampers (axial and torsional), and how is engine vibration reduced?",
+    "a": "Main engines fit a hydraulic axial detuner/damper at the forward end of the crankshaft to damp fore-and-aft crankshaft thrust vibrations, and a viscous silicone-fluid or tuned spring torsional vibration damper to absorb crankshaft twisting oscillations at critical RPMs. Engine vibration is further reduced by maintaining balanced cylinder compression/peak pressures, using hydraulic/pneumatic top bracings and moment compensators, and avoiding continuous operation in barred speed ranges."
   },
   {
     "s": 2,
-    "q": "What are the different types of valves used onboard, and list all parts of a globe valve."
+    "q": "What are the different types of valves used onboard, and list all parts of a globe valve.",
+    "a": "Common shipboard valves include globe valves (throttling/flow control), gate/sluice valves (full open/close isolation), butterfly valves (compact seawater/cargo isolation), non-return/check valves, ball valves, and spring-loaded relief valves. A globe valve consists of the body, seat ring, valve disc/plug, spindle/stem, bonnet, stuffing box with gland packing and gland follower, yoke/bridge, and handwheel."
   },
   {
     "s": 3,
-    "q": "Explain the working principle of a 3-phase induction motor."
+    "q": "Explain the working principle of a 3-phase induction motor.",
+    "a": "When a 3-phase AC supply is fed to the stator windings, it produces a Rotating Magnetic Field (RMF) spinning at synchronous speed (Ns = 120f / P). By Faraday's law of electromagnetic induction, this rotating flux cuts the stationary rotor conductors, inducing an EMF and current in the rotor bars. According to Lenz's law, the rotor develops torque and rotates in the same direction as the RMF at a slightly lower speed (slip) to maintain induced current."
   },
   {
     "s": 3,
-    "q": "What is a preferential trip, how does it work, and which loads are tripped?"
+    "q": "What is a preferential trip, how does it work, and which loads are tripped?",
+    "a": "A preferential trip is a protective load-shedding relay system on the Main Switchboard that prevents generator blackout when a running generator becomes overloaded (typically >100–110% rated current). After a short time delay (5–15 seconds in stages), it automatically trips non-essential consumers—such as accommodation air conditioning, galley equipment, ventilation fans, and deck cranes—while keeping propulsion, steering, and navigation essentials running."
   },
   {
     "s": 3,
-    "q": "List all generator safeties, alarms, and trips."
+    "q": "List all generator safeties, alarms, and trips.",
+    "a": "Electrical trips on the Air Circuit Breaker (ACB) include short-circuit (instantaneous), overcurrent (IDMT), reverse power trip (5–15% rated kW after 3–5 seconds), under-voltage (<85%), and under/over-frequency. Prime mover alarms and trips include low lube oil pressure trip, high jacket water temperature trip, engine overspeed trip (~115% RPM), high winding/bearing temperature alarms, and loss of excitation."
   },
   {
     "s": 3,
-    "q": "How is an Insulation Resistance (IR / Megger) test carried out, how do you identify low insulation, and what are acceptable values?"
+    "q": "How is an Insulation Resistance (IR / Megger) test carried out, how do you identify low insulation, and what are acceptable values?",
+    "a": "First isolate and lock out the circuit, discharge any capacitive charge, and disconnect sensitive electronic/AVR components. Connect the Megger leads between each phase conductor and earth (and between phases), applying 500V DC (for 440V systems) or 1000V DC (for high voltage) for 1 minute. Acceptable minimum IR is generally ≥1 MΩ for 440V motors/switchboards (ideally >10–50 MΩ), while readings below 1 MΩ indicate moisture, carbon dust, or winding insulation breakdown."
   },
   {
     "s": 3,
-    "q": "What are eddy currents, where do they occur in electrical machinery, and how are eddy current losses minimized?"
+    "q": "What are eddy currents, where do they occur in electrical machinery, and how are eddy current losses minimized?",
+    "a": "Eddy currents are circulating electrical currents induced inside conductive iron cores whenever they are exposed to a changing magnetic flux. They occur in transformer cores, generator/motor stator and rotor cores, and electromagnetic brake/contactor cores, causing unwanted I²R heating losses. Eddy current losses are minimized by constructing cores from thin, insulated silicon-steel laminations stacked perpendicular to the induced current path."
   },
   {
     "s": 3,
-    "q": "Explain the working principle of an Automatic Voltage Regulator (AVR)."
+    "q": "Explain the working principle of an Automatic Voltage Regulator (AVR).",
+    "a": "An AVR senses the alternator's 3-phase output terminal voltage via a potential transformer, rectifies it to DC, and compares it against a stable Zener-diode reference voltage. Any voltage error adjusts the firing angle of a thyristor/transistor stage that controls DC excitation current fed to the exciter stator field, automatically raising or lowering rotor magnetic flux to keep terminal voltage constant within ±1% across load changes."
   },
   {
     "s": 3,
-    "q": "List all electric motor safeties and protective devices."
+    "q": "List all electric motor safeties and protective devices.",
+    "a": "Standard motor protections include short-circuit protection (HRC fuses or magnetic circuit breaker), thermal or electronic overload relay (inverse-time current protection), single-phasing/phase-unbalance protection, and under-voltage (no-volt) release coil. Large motors also feature embedded PT100/thermistor winding temperature sensors, anti-condensation space heaters, and locked-rotor/stall protection."
   },
   {
     "s": 3,
-    "q": "Explain the working principle and marine applications of a thermistor."
+    "q": "Explain the working principle and marine applications of a thermistor.",
+    "a": "A thermistor is a temperature-sensitive semiconductor resistor whose resistance changes sharply with temperature—either Negative Temperature Coefficient (NTC, resistance drops as temperature rises) or Positive Temperature Coefficient (PTC, resistance jumps abruptly at a critical threshold). Onboard ships, PTC thermistors are embedded inside electric motor stator windings to trip the contactor on overheating, while NTC thermistors measure temperatures in refrigeration rooms, HVAC ducts, and bearing monitors."
   },
   {
     "s": 3,
-    "q": "List all Main Switchboard (MSB) safeties."
+    "q": "List all Main Switchboard (MSB) safeties.",
+    "a": "MSB electrical safeties include reverse power relays, overcurrent/short-circuit ACB trips, preferential load-shedding trips, earth fault monitoring lamps/relays, interlocking bars preventing simultaneous shore-power and generator closure, and synchroscope/check-synchronizer relays. Physical safeties include insulated handrails, rubber floor mats front and rear, arc-chute barriers, degree-of-protection enclosures (IP22+), and door interlocks on high-voltage panels."
   },
   {
     "s": 3,
-    "q": "What are the types and classification codes of electrical insulating gloves, and what are the required thickness and placement distance for insulating rubber mats in front of a switchboard?"
+    "q": "What are the types and classification codes of electrical insulating gloves, and what are the required thickness and placement distance for insulating rubber mats in front of a switchboard?",
+    "a": "Under IEC 60903, electrical insulating gloves are classified by maximum working voltage: Class 00 (500V AC), Class 0 (1,000V AC — standard for 440V shipboard work), Class 1 (7.5 kV), Class 2 (17 kV), Class 3 (26.5 kV), and Class 4 (36 kV), checked by air-inflation leak test before every use. Insulating rubber mats (IEC 61111) placed in front of and behind the MSB must be at least 1 meter wide covering the full switchboard length, with thickness typically ≥3–6 mm for low voltage (440V) and ≥6–10 mm for high voltage."
   },
   {
     "s": 3,
-    "q": "If an electric motor suddenly stops while running, what could be the reasons and how do you troubleshoot it?"
+    "q": "If an electric motor suddenly stops while running, what could be the reasons and how do you troubleshoot it?",
+    "a": "Common reasons include thermal overload trip (due to mechanical binding, bearing seizure, or high fluid viscosity), blown fuse/single-phasing, under-voltage/control transformer fuse failure, or external process trip (high tank level/pressure switch). First check the starter panel trip indicators and reset button, isolate power, rotate the motor/pump shaft manually to rule out mechanical seizure, test winding continuity and Megger IR values, and check incoming 3-phase voltage before restarting."
   },
   {
     "s": 3,
-    "q": "If a generator suddenly stops generating voltage, how do you troubleshoot and rectify the problem?"
+    "q": "If a generator suddenly stops generating voltage, how do you troubleshoot and rectify the problem?",
+    "a": "First verify prime mover RPM is normal (low speed drops voltage) and check if the field excitation breaker has tripped or a sensing fuse has blown. Next inspect the AVR module, rotating rectifier diodes (open/shorted diodes), and exciter field winding continuity/IR. If residual magnetism has been lost after long layup or maintenance, flash the exciter field briefly using a 12V/24V DC battery through a blocking diode while stationary."
   },
   {
     "s": 3,
-    "q": "What is a Power Management System (PMS), and what alarms on the Main Switchboard are associated with PMS?"
+    "q": "What is a Power Management System (PMS), and what alarms on the Main Switchboard are associated with PMS?",
+    "a": "A PMS is an automated microprocessor control system that monitors busbar power demand and automatically starts, synchronizes, load-shares (kW and kVAR), and stops auxiliary generators to maintain safe spinning reserve and optimal engine loading. Associated MSB/PMS alarms include heavy consumer start-blocking/insufficient available power, generator start/synchronization failure, load-sharing imbalance, frequency/voltage deviation, and preferential trip activation."
   },
   {
     "s": 3,
-    "q": "What is a thyristor (SCR)? Explain its working principle and marine applications."
+    "q": "What is a thyristor (SCR)? Explain its working principle and marine applications.",
+    "a": "A thyristor (Silicon Controlled Rectifier) is a four-layer (PNPN) three-terminal (Anode, Cathode, Gate) solid-state semiconductor switch that blocks current until forward-biased and triggered by a small positive gate pulse, remaining latched ON until anode current falls below the holding threshold. Onboard ships, thyristors are used in Automatic Voltage Regulators (AVRs), soft starters, Variable Frequency Drives (VFDs), battery chargers, and uninterruptible power supplies (UPS)."
   },
   {
     "s": 3,
-    "q": "What type of earthing/distribution system is used onboard ships (insulated neutral vs. earthed neutral), and explain the different earthing arrangements?"
+    "q": "What type of earthing/distribution system is used onboard ships (insulated neutral vs. earthed neutral), and explain the different earthing arrangements?",
+    "a": "Most 440V shipboard systems use an insulated neutral (IT) distribution system where the generator star point is isolated from the ship's hull so a single earth fault does not trip essential machinery immediately, giving engineers time to trace and clear it via earth-fault lamps/monitors. High-voltage (3.3 kV–11 kV) ship systems typically use high-resistance earthed neutral (via a Neutral Earthing Resistor) to limit fault current and prevent transient overvoltages, whereas shore power uses solid earthed neutral (TN/TT)."
   },
   {
     "s": 3,
-    "q": "What are the marine applications of a Programmable Logic Controller (PLC), and what components are inside a PLC?"
+    "q": "What are the marine applications of a Programmable Logic Controller (PLC), and what components are inside a PLC?",
+    "a": "PLCs control automated shipboard systems including main engine maneuvering/safety systems, Power Management Systems (PMS), boiler combustion/water-level controls, ballast/cargo valve consoles, and bilge/purifier automation. Inside a PLC are the Power Supply unit, Central Processing Unit (CPU with memory), Digital and Analog Input/Output (I/O) modules, and Communication interface ports."
   },
   {
     "s": 3,
-    "q": "What is a soft starter? Explain its working principle and advantages over star-delta or DOL starters."
+    "q": "What is a soft starter? Explain its working principle and advantages over star-delta or DOL starters.",
+    "a": "A soft starter uses back-to-back anti-parallel thyristors (SCRs) in each of the three motor supply phases to gradually increase the firing angle and ramp up motor terminal voltage smoothly during startup. Unlike DOL (which draws 6–8× full-load current) or star-delta starters (which cause a mechanical torque spike during changeover), a soft starter provides stepless acceleration, limits inrush current, and eliminates water hammer in centrifugal pumps."
   },
   {
     "s": 4,
-    "q": "How do you measure rudder bearing clearance and rudder drop?"
+    "q": "How do you measure rudder bearing clearance and rudder drop?",
+    "a": "In dry dock, rudder neck and pintle bearing clearances are measured by inserting long feeler gauges between the rudder stock/pintle sleeve and bush at four quadrants (forward, aft, port, starboard) after jacking the rudder side-to-side. Rudder drop is measured by checking the vertical clearance between the rudder palm/jumping bar and the stern frame jumping stopper using feeler gauges or a vernier depth gauge, comparing against original builder tram marks."
   },
   {
     "s": 4,
-    "q": "How do you measure propeller clearance and propeller drop, and what happens if the clearance exceeds limits?"
+    "q": "How do you measure propeller clearance and propeller drop, and what happens if the clearance exceeds limits?",
+    "a": "Propeller clearance (stern tube bearing weardown) is measured in dry dock using a poker gauge (depth micrometer inserted through a plug on top of the stern tube to the tailshaft) or wedge/feeler gauges at the top and bottom of the rope guard, and propeller drop is checked with a trammel gauge from a hull punch mark to the shaft center. If clearance exceeds Class limits (typically 6–8 mm for lignum vitae/water-lubricated or ~1.5–2.5 mm for white-metal oil-lubricated bearings), it causes severe tailshaft vibration, stern tube seal oil leakage, uneven gear/thrust loading, and risk of shaft bending fatigue."
   },
   {
     "s": 4,
-    "q": "How do you measure main engine thrust bearing clearance, and how do you overhaul a thrust bearing?"
+    "q": "How do you measure main engine thrust bearing clearance, and how do you overhaul a thrust bearing?",
+    "a": "Thrust bearing axial clearance (end float) is measured by mounting a dial indicator on the engine frame against the thrust collar face and jacking the crankshaft/thrust shaft fully forward and then fully aft using hydraulic jacks or a crowbar. During overhaul, remove the upper thrust housing cover, lift out the white-metal tilting pads (ahead and astern), inspect for wiping, scoring, or fatigue cracking, measure pad thickness with a micrometer, clean oil nozzles, and reassemble with fresh clearances within maker limits."
   },
   {
     "s": 4,
-    "q": "How do you measure auxiliary engine axial bearing clearance?"
+    "q": "How do you measure auxiliary engine axial bearing clearance?",
+    "a": "Mount a magnetic-base dial gauge on the engine block with its plunger resting flat against the flywheel face or forward crankshaft pulley flange. Using a suitable lever or jack, push the crankshaft fully toward one end, zero the dial indicator, then lever the crankshaft firmly in the opposite direction to read total axial thrust clearance (typically 0.15–0.35 mm)."
   },
   {
     "s": 4,
-    "q": "What are the different types of welding used onboard?"
+    "q": "What are the different types of welding used onboard?",
+    "a": "The most common welding process onboard ships is Shielded Metal Arc Welding (SMAW / stick welding) for structural steel repairs, followed by Gas Tungsten Arc Welding (GTAW / TIG) for stainless steel, copper-nickel, and aluminum pipes, and Gas Metal Arc Welding (GMAW / MIG-MAG) for faster fabrication. Oxy-acetylene gas welding and brazing are also carried out for thin sheet metal and copper refrigerant piping."
   },
   {
     "s": 4,
-    "q": "Which gases are used in oxy-acetylene welding and gas cutting, and what is the specific working pressure of each gas?"
+    "q": "Which gases are used in oxy-acetylene welding and gas cutting, and what is the specific working pressure of each gas?",
+    "a": "Oxy-acetylene welding and cutting use pure Oxygen (black cylinder) and Acetylene (maroon cylinder dissolved in acetone inside a porous mass). For standard welding and cutting on medium steel plates, acetylene regulator working pressure is strictly kept below 1.0 bar (typically 0.2–0.5 bar, never exceeding 1.5 bar as free acetylene becomes explosively unstable), while oxygen pressure is set around 0.5–1.0 bar for welding and 2.0–4.0 bar for gas cutting depending on plate thickness."
   },
   {
     "s": 4,
-    "q": "What checks and calibration measurements do you carry out on a cylinder liner, how do you determine if it can run until the next decarb, and what are the wear limits?"
+    "q": "What checks and calibration measurements do you carry out on a cylinder liner, how do you determine if it can run until the next decarb, and what are the wear limits?",
+    "a": "Clean the liner bore and inspect visually for vertical scuffing, micro-seizure, cloverleafing, cracks, and blocked cylinder oil grooves, then measure internal bore diameters using an inside micrometer and template bar at 5–6 vertical levels in both Forward-Aft and Port-Starboard directions. A liner can remain in service until the next decarb if maximum wear is below the maker's limit (typically 0.4% to 0.8% of bore diameter, e.g., ~2.4–4.8 mm on a 600 mm bore) and the rate of wear (~0.03–0.05 mm/1,000 hrs) multiplied by remaining running hours will not exceed that limit."
   },
   {
     "s": 4,
-    "q": "Where does maximum wear/ovality occur in a cylinder liner (forward-aft vs. port-starboard, top vs. bottom), and why?"
+    "q": "Where does maximum wear/ovality occur in a cylinder liner (forward-aft vs. port-starboard, top vs. bottom), and why?",
+    "a": "Maximum liner wear occurs at the top dead center (TDC) position of the top compression ring, where combustion gas pressure forcing the ring against the wall is highest, temperatures peak, oil film viscosity is lowest, and piston speed drops to zero (boundary lubrication). On crosshead 2-stroke engines, wear is typically higher in the Port-Starboard plane due to athwartship ship rolling and guide-shoe side thrust reactions, whereas on 4-stroke trunk-piston engines it is highest in the thrust/anti-thrust (Port-Starboard) plane."
   },
   {
     "s": 4,
-    "q": "What causes a secondary crankcase explosion, how do crankcase relief valves work and get tested, and how is an explosion prevented?"
+    "q": "What causes a secondary crankcase explosion, how do crankcase relief valves work and get tested, and how is an explosion prevented?",
+    "a": "A primary explosion occurs when a hot spot (overheated bearing/piston) vaporizes lube oil into an explosive mist and ignites it, blowing out the crankcase relief valves; if air rushes back into the partial vacuum created inside the crankcase and mixes with remaining unburned oil mist, a far more violent secondary explosion occurs. Crankcase relief valves have a spring-loaded aluminum disc that opens at ~0.05 bar overpressure, internal wire-mesh flame arrestors wetted with oil to cool escaping gases, and close instantaneously to prevent air ingress; they are tested by manually checking spring freedom, sealing O-rings, and flame-trap cleanliness. Explosions are prevented by Oil Mist Detectors (OMD), bearing temperature sensors, and never opening crankcase doors for at least 15–20 minutes after stopping an overheated engine."
   },
   {
     "s": 4,
-    "q": "Explain the vapour compression refrigeration cycle, including state and temperature changes at each stage."
+    "q": "Explain the vapour compression refrigeration cycle, including state and temperature changes at each stage.",
+    "a": "1) Compression: Low-pressure superheated vapor (e.g., -20°C to -10°C) is compressed adiabatically to high-pressure superheated vapor (~10–14 bar, 60–80°C). 2) Condensation: Seawater cools the vapor in the condenser, removing superheat and latent heat to turn it into high-pressure subcooled liquid (~35–40°C). 3) Expansion: The TXV throttles the liquid isenthalpically, dropping pressure and temperature into a cold low-pressure liquid-vapor flash mixture (~-25°C to -15°C). 4) Evaporation: Inside the cold room evaporator coils, the refrigerant absorbs latent heat from cargo/provisions and boils completely into low-pressure superheated vapor."
   },
   {
     "s": 4,
-    "q": "Which refrigerants are used onboard, and what are the desirable properties of a refrigerant?"
+    "q": "Which refrigerants are used onboard, and what are the desirable properties of a refrigerant?",
+    "a": "Modern ships use zero-ODP HFC/HFO refrigerants such as R-404A, R-407C, R-507A, R-134a, and R-448A/R-449A (replacing phased-out HCFC R-22). Desirable properties include a low boiling point at atmospheric pressure, high latent heat of vaporization, moderate condensing pressure, miscibility with compressor lube oil, non-toxicity, non-flammability, chemical stability, and zero Ozone Depletion Potential (ODP) with low Global Warming Potential (GWP)."
   },
   {
     "s": 4,
-    "q": "What is bumping clearance in a reciprocating compressor, how is it measured, and how is it adjusted?"
+    "q": "What is bumping clearance in a reciprocating compressor, how is it measured, and how is it adjusted?",
+    "a": "Bumping clearance is the small axial gap between the top of the piston crown at Top Dead Center (TDC) and the underside of the cylinder head/valve plate (typically 0.5–1.2 mm), provided to prevent mechanical collision due to thermal expansion and bearing wear while minimizing re-expansion clearance volume. It is measured by placing soft lead wire across the piston crown, bolting down the cylinder head, turning the flywheel past TDC, and measuring the flattened lead thickness with a micrometer; it is adjusted by adding or removing cylinder head/liner shims or gaskets."
   },
   {
     "s": 4,
-    "q": "Why are two concentric valve springs provided on auxiliary engine cylinder head inlet and exhaust valves?"
+    "q": "Why are two concentric valve springs provided on auxiliary engine cylinder head inlet and exhaust valves?",
+    "a": "Two concentric helical springs (wound in opposite directions—one left-hand and one right-hand) are fitted to prevent valve spring surge/harmonic resonance at high engine RPMs and to prevent the broken coil of one spring from interlocking into the other. Additionally, if one spring fractures during operation, the second spring retains sufficient force to keep the valve closing and prevent it from dropping into the cylinder and destroying the piston."
   },
   {
     "s": 4,
-    "q": "What is the function of a Rotocap on an exhaust valve?"
+    "q": "What is the function of a Rotocap on an exhaust valve?",
+    "a": "A Rotocap is a mechanical ball-and-ramp valve rotator fitted under the exhaust valve spring on 4-stroke auxiliary engines that turns the valve spindle slightly (a few degrees) every time the valve opens. This continuous slow rotation ensures uniform circumferential temperature distribution across the valve head, wipes away carbon/ash deposits from the sealing seat, prevents localized hot spots and blow-by guttering, and extends valve overhaul intervals."
   },
   {
     "s": 4,
-    "q": "What are the common types of welding defects?"
+    "q": "What are the common types of welding defects?",
+    "a": "Common weld defects include porosity (trapped gas pockets), slag inclusions, lack of fusion, incomplete root penetration, undercut (groove melted along the weld toe), overlap, crater cracks, hot/cold cracking, and excessive spatter or distortion."
   },
   {
     "s": 4,
-    "q": "What is meant by 2G and 3G welding positions?"
+    "q": "What is meant by 2G and 3G welding positions?",
+    "a": "The 'G' stands for Groove weld: 2G is the horizontal groove welding position where the plates are vertical and the weld axis runs horizontally across the vertical face. 3G is the vertical groove welding position where both the plates and the weld axis are vertical, welded either vertical-up (for deeper penetration on thick plates) or vertical-down."
   },
   {
     "s": 4,
-    "q": "What certification is required for a professional welder?"
+    "q": "What certification is required for a professional welder?",
+    "a": "A professional marine welder must hold a valid Welder Qualification Test (WQT) certificate issued by a Classification Society (such as DNV, Lloyd's Register, ABS, or IRS) in accordance with international standards like ASME Section IX, ISO 9606-1, or AWS D1.1, specifying the qualified welding process, material grade, thickness range, and welding positions (e.g., 3G/4G/6G)."
   },
   {
     "s": 4,
-    "q": "How do you measure main bearing, bottom-end bearing, and crosshead bearing clearances, and what action do you take if crosshead clearance is excessive?"
+    "q": "How do you measure main bearing, bottom-end bearing, and crosshead bearing clearances, and what action do you take if crosshead clearance is excessive?",
+    "a": "Clearances are measured using feeler gauges inserted between the top bearing shell and journal (when accessible) or by the lead-wire/Plastigauge compression method—laying soft lead wire/Plastigauge across the journal, torquing the bearing cap to full specification, removing the cap, and measuring the flattened thickness. If crosshead bearing clearance exceeds maker limits, replace the thin-walled tri-metal bearing shells with new standard spares (never file the bearing cap faces on precision thin-walled shells) and inspect the crosshead pin surface for ovality or scoring."
   },
   {
     "s": 4,
-    "q": "How do you take crankshaft deflections, and what do the readings indicate?"
+    "q": "How do you take crankshaft deflections, and what do the readings indicate?",
+    "a": "Mount a specialized dial gauge between punch marks on the inside faces of each crankweb (at distance S = (D+L)/2 from shaft centerline), zero it near Bottom Dead Center (port side of con-rod), and record readings at Port, Top, Starboard, and BDC (starboard side) while turning the engine ahead. Vertical deflection (Top minus Bottom) indicates main bearing wear-down/misalignment or hull hogging/sagging, while horizontal deflection (Port minus Starboard) indicates horizontal engine misalignment or chock/holding-down bolt looseness."
   },
   {
     "s": 4,
-    "q": "Explain the construction and function of a main engine piston rod stuffing box."
+    "q": "Explain the construction and function of a main engine piston rod stuffing box.",
+    "a": "Mounted in the double-bottom diaphragm plate below the scavenge space, the stuffing box houses a multi-tier cast-iron/bronze gland box containing upper sealing/scraper rings (to block scavenge air and dirty cylinder oil blow-down) and lower inward-facing oil scraper rings (to wipe clean crankcase system oil off the piston rod), separated by a cofferdam drain space led to the stuffing box drain tank. Its function is to prevent scavenge air/sludge from contaminating crankcase system oil and stop crankcase oil from entering the scavenge space."
   },
   {
     "s": 4,
-    "q": "When a piston is removed during overhaul, what clearances (ring butt, axial, radial) and piston crown checks do you carry out, and what do you do if butt clearance is too small?"
+    "q": "When a piston is removed during overhaul, what clearances (ring butt, axial, radial) and piston crown checks do you carry out, and what do you do if butt clearance is too small?",
+    "a": "Inspect the piston crown for burning/erosion using a burn-away profile template, dye-penetrant test for thermal cracks, and measure ring groove heights (checking chrome plating wear). Place each new piston ring squarely inside the unworn lower cylinder liner to measure ring butt (end) clearance with feeler gauges, and measure axial (vertical groove) and radial (back) clearances on the piston; if butt clearance is smaller than maker minimum, carefully file the ring ends flat with a fine smooth file and deburr the edges so thermal expansion does not cause ring seizure."
   },
   {
     "s": 4,
-    "q": "What clearances are measured during the overhaul of a centrifugal pump?"
+    "q": "What clearances are measured during the overhaul of a centrifugal pump?",
+    "a": "During a centrifugal pump overhaul, measure the diametral running clearance between the impeller hub and casing wear rings (typically 0.3–0.6 mm), neck bush/interstage bush clearance, shaft runout/deflection on V-blocks using a dial indicator (<0.03 mm), axial end-play of the rotor assembly, and mechanical seal spring working length."
   },
   {
     "s": 4,
-    "q": "What is the difference between destructive and non-destructive testing (NDT)? Give examples of each."
+    "q": "What is the difference between destructive and non-destructive testing (NDT)? Give examples of each.",
+    "a": "Destructive testing permanently damages or breaks a test specimen to determine its mechanical strength limits (examples: tensile test, Charpy impact test, hardness/bend test), whereas Non-Destructive Testing (NDT) inspects actual engine/hull components for surface or internal flaws without impairing their future serviceability (examples: Dye Penetrant Testing, Magnetic Particle Inspection, Ultrasonic Testing, and Radiography)."
   },
   {
     "s": 4,
-    "q": "How is a boiler accumulation pressure test carried out?"
+    "q": "How is a boiler accumulation pressure test carried out?",
+    "a": "Performed during survey/commissioning to verify safety valve relieving capacity, close the main steam stop valve (leaving only essential feed/fuel supply open), maintain maximum firing rate with feed water shut off as far as safe, and record steam pressure over a maximum of 15 minutes (7 minutes for water-tube boilers). Both safety valves must discharge all generated steam such that boiler pressure never rises more than 10% above the approved Maximum Allowable Working Pressure (MAWP)."
   },
   {
     "s": 4,
-    "q": "How do you carry out a boiler gauge glass blow-down, what do you do if the gauge glass shows empty, and how do you safely replace a broken gauge glass?"
+    "q": "How do you carry out a boiler gauge glass blow-down, what do you do if the gauge glass shows empty, and how do you safely replace a broken gauge glass?",
+    "a": "To blow down: close water cock, open drain cock to blow steam cock clear, close steam cock and open water cock to blow water cock clear, then close drain cock and open steam cock—water must rise briskly to working level. If the gauge glass appears empty, blow it down immediately; if still empty, shut off the burner and feed check valve at once (never add cold water to an overheated dry drum) and let the boiler cool gradually. To replace a broken glass: wear face shield/gloves, isolate steam and water cocks, open drain, loosen top/bottom gland nuts, insert the new toughened borosilicate glass with fresh packing sleeves, tighten evenly, and warm through slowly by cracking the steam cock slightly before opening water."
   },
   {
     "s": 4,
-    "q": "During your watch, an exhaust valve or cylinder exhaust high-temperature alarm sounds. What are the reasons and what actions will you take?"
+    "q": "During your watch, an exhaust valve or cylinder exhaust high-temperature alarm sounds. What are the reasons and what actions will you take?",
+    "a": "Common reasons include a leaking/burnt exhaust valve seat, defective fuel injector (dribbling/poor atomization), late fuel injection timing, fouled turbocharger/air cooler causing air starvation, or a faulty thermocouple. Actions: reduce engine RPM/load to bring exhaust temperature within safe limits, check cooling water/lube oil temperatures and scavenge air pressure, compare peak/compression pressures and fuel index on that unit, and plan to overhaul the fuel injector or exhaust valve at the next safe opportunity."
   },
   {
     "s": 4,
-    "q": "Explain the full procedure for checking and adjusting tappet clearance, why it is provided, and what happens if it is too high or too low."
+    "q": "Explain the full procedure for checking and adjusting tappet clearance, why it is provided, and what happens if it is too high or too low.",
+    "a": "Bar the engine until the target cylinder is at Firing TDC (both inlet and exhaust valves closed, rockers loose), insert a feeler gauge of specified thickness between the valve stem/bridge tip and rocker arm pad, loosen the locknut, adjust the screw for a slight sliding drag, and re-torque the locknut while holding the screw. Tappet clearance accommodates thermal expansion of valve stems and pushrods at operating temperature; if too small, valves fail to close tightly (causing compression loss and burnt exhaust valves), whereas if too large, valves open late and close early with noisy hammering and reduced breathing."
   },
   {
     "s": 4,
-    "q": "Explain the procedure for overhauling a fuel injection pump, its clearances, high-pressure pipe connection checks, and what to do if it fails to build pressure after assembly."
+    "q": "Explain the procedure for overhauling a fuel injection pump, its clearances, high-pressure pipe connection checks, and what to do if it fails to build pressure after assembly.",
+    "a": "Dismantle the pump in a clean workshop, inspect the matched plunger and barrel for scoring/erosion (replace as a paired set—typical diametral clearance is 0.003–0.008 mm), check delivery valve seat, spring, and control rack/pinion timing marks, and reassemble with new O-rings. Inspect double-walled high-pressure pipe cones/sealing faces for pitting and torque evenly. If it fails to build pressure after assembly, check for air-lock (vent thoroughly), stuck puncture/spill valve, incorrect plunger orientation (helix upside down), or damaged O-rings."
   },
   {
     "s": 4,
-    "q": "What checks do you carry out during main engine and auxiliary engine crankcase inspections?"
+    "q": "What checks do you carry out during main engine and auxiliary engine crankcase inspections?",
+    "a": "Wait 15–20 minutes after stopping before opening doors, use explosion-proof torches, and check for white-metal debris/shavings in the sump tray, discolored/overheated bearings, loose locking wires/split pins on bottom-end and main bearing bolts, broken/loose lubricating oil pipes and spray nozzles, oil mist detector (OMD) sampling tubes, and chain tension/guide wear (if chain-driven)."
   },
   {
     "s": 4,
-    "q": "What are the different types of bearings used in a 2-stroke crosshead main engine?"
+    "q": "What are the different types of bearings used in a 2-stroke crosshead main engine?",
+    "a": "A 2-stroke crosshead main engine uses thin-walled tri-metal main bearings, bottom-end (crankpin) bearings, and crosshead bearings (where the lower half carries full firing load without oil grooves), white-metal-lined cast-iron crosshead guide shoes, Michell tilting-pad thrust bearings, and camshaft/chain-wheel journal bearings."
   },
   {
     "s": 4,
-    "q": "What is crankshaft slip (shrink-fit slip), what is its allowable limit, and how do you check it?"
+    "q": "What is crankshaft slip (shrink-fit slip), what is its allowable limit, and how do you check it?",
+    "a": "Crankshaft slip is the circumferential angular displacement between a shrink-fitted crankweb and journal caused by excessive shock torque (such as water-lock in a cylinder, grounding, or propeller fouling). It is checked visually by inspecting the alignment of permanent chisel reference marks stamped across the web-to-journal shrink-fit interface; zero slip is normally permitted, though makers/Class may allow up to ~1–2 mm only after ultrasonic and deflection verification."
   },
   {
     "s": 4,
-    "q": "What are the different types of crankshaft construction, and how are the web and crankpin joined in a semi-built crankshaft?"
+    "q": "What are the different types of crankshaft construction, and how are the web and crankpin joined in a semi-built crankshaft?",
+    "a": "Crankshafts are classified as solid-forged (used in 4-stroke auxiliary engines), semi-built (used in modern 2-stroke engines), and fully-built (older large engines). In a semi-built crankshaft, each crankpin and its two adjacent webs are forged/cast as a single integral U-piece, which is then shrink-fitted onto the separate main journals by heating the web bore (~280–320°C) and sliding it over the cold journal."
   },
   {
     "s": 4,
-    "q": "What are the different types of welding electrodes?"
+    "q": "What are the different types of welding electrodes?",
+    "a": "SMAW electrodes are classified by flux coating type—such as rutile (E6013, smooth arc for general mild steel), basic/low-hydrogen (E7018, high crack resistance for structural/high-tensile steel, must be kept dry in a baking oven), cellulosic (E6010/E6011, deep penetration for root passes), and iron-powder electrodes—as well as specialty stainless steel (E308/E316), cast-iron (nickel-based), and hard-facing electrodes."
   },
   {
     "s": 4,
-    "q": "What current and voltage settings do you use for welding a 10 mm steel plate?"
+    "q": "What current and voltage settings do you use for welding a 10 mm steel plate?",
+    "a": "For welding a 10 mm mild steel plate using a 3.2 mm or 4.0 mm E7018/E6013 electrode in multi-pass runs (root, fill, and cap), set the welding current to approximately 110–140 A (for 3.2 mm rod) or 140–180 A (for 4.0 mm rod). Open-circuit voltage is typically 50–80 V DC, while actual arc welding voltage across the plate stays around 22–28 V."
   },
   {
     "s": 4,
-    "q": "Explain the procedure for overhauling, assembling (O-ring/gasket materials), and pressure-testing a fuel injector valve."
+    "q": "Explain the procedure for overhauling, assembling (O-ring/gasket materials), and pressure-testing a fuel injector valve.",
+    "a": "Dismantle the fuel valve in a clean diesel bath, clean carbon deposits using brass brushes (never steel wire), inspect the needle valve and nozzle seat/spray holes, and check spring free length. Reassemble using heat- and fuel-resistant Viton (FKM) O-rings and annealed copper sealing washers, then mount on a hand test rig to verify opening/cracking pressure, spray atomization pattern, dry tip without dribbling, and pressure-drop tightness (holding ~10–20 bar below opening pressure for 10 seconds)."
   },
   {
     "s": 4,
-    "q": "When an Oil Mist Detector (OMD) alarm sounds, how do you verify if it is genuine or a false alarm, how do you test OMD operation, and what actions do you take?"
+    "q": "When an Oil Mist Detector (OMD) alarm sounds, how do you verify if it is genuine or a false alarm, how do you test OMD operation, and what actions do you take?",
+    "a": "Immediately reduce engine RPM/slow down (the engine usually slows down automatically), check which cylinder/crankcase unit triggered the high-opacity reading on the OMD panel, and cross-check main/crankpin bearing temperatures, jacket cooling water temperatures, and scavenge temperatures. Never open any crankcase doors immediately; keep away from crankcase relief valves, stop the engine once safe, keep lube oil and cooling water pumps running, and wait at least 15–20 minutes to cool before opening doors to inspect. OMD operation is tested routinely using the built-in optical test card/filter or clean air purge check."
   },
   {
     "s": 4,
-    "q": "What forces act inside a purifier bowl after bowl closing?"
+    "q": "What forces act inside a purifier bowl after bowl closing?",
+    "a": "Once the bowl closes and spins at high speed (~7,000–10,000 RPM), strong centrifugal hydraulic pressure generated by the liquid ring acts upward on the underside of the bowl hood and downward on the upper surface of the sliding bowl bottom (tending to push the bowl open). Simultaneously, operating closing water fed beneath the sliding bowl bottom acts over a larger effective radial area, generating a greater upward hydraulic closing force that holds the sliding bowl tightly against the main seal ring."
   },
   {
     "s": 4,
-    "q": "How do you check connecting rod length and alignment?"
+    "q": "How do you check connecting rod length and alignment?",
+    "a": "Check the connecting rod eye-to-eye length against maker blueprints using an internal stick micrometer or trammel gauge between the big-end bore and small-end/crosshead bore. Alignment (bend and twist) is checked on a surface plate using precision mandrels fitted through both bores, measuring parallelism with dial indicators or equal-height slip gauges across both ends."
   },
   {
     "s": 4,
-    "q": "What specifications do you provide when ordering a bolt?"
+    "q": "What specifications do you provide when ordering a bolt?",
+    "a": "When ordering a bolt, specify the thread standard and nominal diameter (e.g., M16), thread pitch (coarse or fine, e.g., × 2.0 mm), shank length under the head (and threaded length), head type (hexagonal, socket cap, countersunk), material grade/strength class (e.g., high-tensile steel 8.8, 10.9, or SS 316), and surface finish/coating."
   },
   {
     "s": 4,
-    "q": "Which parts and defects are inspected during a centrifugal pump overhaul, and what materials are used for the casing, bearings, and wear ring?"
+    "q": "Which parts and defects are inspected during a centrifugal pump overhaul, and what materials are used for the casing, bearings, and wear ring?",
+    "a": "Inspect the impeller for cavitation pitting, erosion, and vane cracks; check the shaft for scoring at the seal sleeve, straightness/runout, and keyway wear; inspect ball/roller bearings for spalling or play, and measure wear ring clearances. Pump casings are typically cast iron or bronze/ni-al bronze (for seawater), bearings are high-carbon chrome steel, and renewable wear rings are made of softer sacrificial bronze, leaded bronze, or PTFE/composite so the ring wears before the expensive impeller."
   },
   {
     "s": 4,
-    "q": "Explain the step-by-step procedure for taking over, keeping, and handing over an engine room watch."
+    "q": "Explain the step-by-step procedure for taking over, keeping, and handing over an engine room watch.",
+    "a": "Arrive 15–20 minutes early, review standing orders, night orders, and active alarms/work permits, then walk through the entire engine room checking tank levels, pressures, temperatures, purifiers, boilers, bilges, and steering gear before signing the logbook. During the watch, conduct regular physical rounds, monitor ECR parameters, maintain bunker/fuel transfers, and log readings every 4 hours. Never hand over the watch if the relieving engineer is unfit or during an ongoing critical maneuver/emergency until stabilized and approved by the Chief Engineer."
   },
   {
     "s": 4,
-    "q": "What major maintenance jobs were carried out in the engine room during your contract?"
+    "q": "What major maintenance jobs were carried out in the engine room during your contract?",
+    "a": "State 3–4 actual jobs you participated in onboard (for example: main engine unit decarbonization and piston ring renewal, exhaust valve overhaul, auxiliary engine cylinder head and fuel injector overhaul, purifier bowl dismantling and seal renewal, or seawater centrifugal pump mechanical seal and wear ring replacement). Be ready to explain the exact isolation permits, lifting gear checks, clearances measured, and post-overhaul leak/operational tests for each job."
   },
   {
     "s": 4,
-    "q": "What are the safeties fitted on a Main Air Compressor (MAC), and why do 1st-stage or 2nd-stage relief valves lift?"
+    "q": "What are the safeties fitted on a Main Air Compressor (MAC), and why do 1st-stage or 2nd-stage relief valves lift?",
+    "a": "Main air compressor safeties include 1st- and 2nd-stage spring-loaded relief valves, a bursting disc/relief valve on the intercooler water jacket, low lube oil pressure trip, high discharge air temperature alarm/trip, non-return discharge valve, and fusible plug on the air receiver. The 1st-stage relief valve lifts if the 2nd-stage suction or delivery valves are broken/leaking (causing high interstage pressure) or if the intercooler air side is choked; the 2nd-stage relief valve lifts if the discharge line isolating valve is closed, non-return valve is stuck, or air bottle pressure switch fails to cut out."
   },
   {
     "s": 4,
-    "q": "What are the reasons for a purifier overflowing through the water outlet or sludge ports?"
+    "q": "What are the reasons for a purifier overflowing through the water outlet or sludge ports?",
+    "a": "Overflow through the heavy-phase (water) outlet happens if the water seal is lost (wrong gravity disc ID too large, feed oil temperature too low/high viscosity, sudden feed surge, or low bowl RPM). Overflow through the sludge ports occurs if the main bowl seal ring is damaged/worn, operating closing water pressure is too low or solenoid valve leaks, or sludge paring/discharge nozzles are choked."
   },
   {
     "s": 4,
-    "q": "What are the possible reasons for a boiler flame failure alarm?"
+    "q": "What are the possible reasons for a boiler flame failure alarm?",
+    "a": "A boiler flame failure alarm triggers when the flame eye (photocell) fails to detect flame light due to a dirty/sooty photocell lens, water in the fuel oil, choked burner nozzle tip, incorrect fuel oil viscosity/temperature, fuel pump or solenoid valve failure, faulty ignition transformer/electrodes, or excessive forced-draft air blowing the flame off the burner."
   },
   {
     "s": 4,
-    "q": "What items are checked on an engine room arrival checklist?"
+    "q": "What items are checked on an engine room arrival checklist?",
+    "a": "Before port arrival, test astern propulsion and air-starting reversing ahead of time, switch main engine fuel to low-sulphur fuel if entering an ECA, start an additional auxiliary generator on the switchboard, verify steering gear pumps (both running in restricted waters), check main air compressor auto-start and full air bottles (30 bar), test engine room telegraph/communications, and synchronize ECR and Bridge clocks."
   },
   {
     "s": 4,
-    "q": "What is the full form of MROL?"
+    "q": "What is the full form of MROL?",
+    "a": "In the STCW / DG Shipping MEO Class IV oral examination syllabus, MROL stands for Maintenance and Repair at the Operational Level (Function 6)."
   },
   {
     "s": 4,
-    "q": "What safeties are fitted on an engine room overhead crane, and what type of brake is used (electromagnetic brake)?"
+    "q": "What safeties are fitted on an engine room overhead crane, and what type of brake is used (electromagnetic brake)?",
+    "a": "Engine room overhead crane safeties include upper and lower hoist limit switches, longitudinal/transverse travel limit switches, overload cut-out sensor, emergency stop pendant button, mechanical end-stops, and sea-fastening locking pins. It uses a fail-safe spring-applied, electro-magnetic disc brake that automatically clamps and holds the load immediately whenever power is cut off or released."
   },
   {
     "s": 4,
-    "q": "Explain the procedure and safety precautions for removing and overhauling an auxiliary engine fuel injector."
+    "q": "Explain the procedure and safety precautions for removing and overhauling an auxiliary engine fuel injector.",
+    "a": "Stop the engine, shut and tag out the fuel oil inlet/return valves, open indicator cocks, and relieve residual high-pressure fuel line pressure while wearing safety goggles and gloves. Disconnect the high-pressure fuel pipe and leak-off pipe, remove the injector hold-down clamp/nuts, extract the injector using a jacking puller, clean the pocket seat, overhaul and pressure-test the injector on the test rig, and refit with a new annealed copper washer torqued evenly."
   },
   {
     "s": 4,
-    "q": "What checks are carried out during a scavenge space inspection?"
+    "q": "What checks are carried out during a scavenge space inspection?",
+    "a": "Engage the turning gear, isolate starting air, open scavenge doors after ventilating, and inspect piston rings (free movement in grooves, wear, breakage, sharp edges) and piston skirts for vertical scuffing/scoring while barring the engine through a full revolution. Also check cylinder liner walls for vertical scratches, lubrication quill oil delivery, scavenge flap/non-return valves, and clean out accumulated carbon sludge and verify clear scavenge drain lines."
   },
   {
     "s": 4,
-    "q": "Explain the procedure and checks for overhauling an auxiliary engine cylinder head and its exhaust valve parts."
+    "q": "Explain the procedure and checks for overhauling an auxiliary engine cylinder head and its exhaust valve parts.",
+    "a": "Isolate cooling water, fuel, and starting air, drain jacket water, remove rocker arms, manifolds, and fuel injector, loosen head nuts in cross-sequence, and lift the cylinder head onto a wooden workbench. Dismantle the valve rotocaps, cotters, upper/lower spring retainers, concentric springs, valve guides, and inlet/exhaust valve spindles; clean carbon, lap valves lightly onto seats (checking blue contact band), measure stem-to-guide clearance, pressure-test the water jacket, and reassemble with a new head gasket."
   },
   {
     "s": 4,
-    "q": "What is the purpose of a bursting disc, and where is it fitted?"
+    "q": "What is the purpose of a bursting disc, and where is it fitted?",
+    "a": "A bursting disc (rupture disc) is a non-reclosing thin copper or graphite pressure-relief membrane designed to rupture instantly at a calibrated overpressure to protect heat exchangers and air casings from catastrophic explosion. It is commonly fitted on the seawater/cooling-water side of air compressor intercoolers and aftercoolers (in case a high-pressure air tube bursts), as well as on CO2 manifold lines and cargo/refrigeration pressure vessels."
   },
   {
     "s": 4,
-    "q": "What causes short-cycling (frequent cut-in/cut-out) in a refrigeration compressor?"
+    "q": "What causes short-cycling (frequent cut-in/cut-out) in a refrigeration compressor?",
+    "a": "Short-cycling on the Low-Pressure (LP) switch occurs due to low refrigerant charge, choked liquid line filter-drier/solenoid valve, iced-up evaporator coils, faulty TXV, or a narrow LP differential setting. Short-cycling on the High-Pressure (HP) switch is caused by inadequate condenser seawater cooling flow, fouled condenser tubes, non-condensable air in the system, or refrigerant overcharge."
   },
   {
     "s": 4,
-    "q": "What checks do you carry out when starting and stopping an air conditioning (A/C) plant?"
+    "q": "What checks do you carry out when starting and stopping an air conditioning (A/C) plant?",
+    "a": "Before starting: verify crankcase heater has warmed compressor oil (eliminating dissolved refrigerant), check compressor sump oil level, open condenser seawater cooling valves, open compressor suction/discharge and liquid line valves, and start the air handling unit (AHU) fan first before starting the compressor in auto. When stopping: close the liquid line solenoid/king valve to pump down the evaporator until the compressor cuts out on LP, then stop the compressor, AHU fan, and cooling water pump."
   },
   {
     "s": 4,
-    "q": "What is the step-by-step procedure for cleaning a duplex lubricating oil filter?"
+    "q": "What is the step-by-step procedure for cleaning a duplex lubricating oil filter?",
+    "a": "Confirm the standby filter chamber is clean and fitted with undamaged mesh/candle elements, crack open its vent cock, and slowly open the equalizing/filling valve so lube oil fills the standby chamber and expels all trapped air without causing a pressure drop. Once solid oil flows from the vent, close the vent, smoothly swing the changeover lever to bring the clean chamber online, isolate and drain the dirty chamber, remove and wash the filter elements in clean gas oil/solvent, and reassemble ready for the next changeover."
   },
   {
     "s": 4,
-    "q": "What are the reasons for the lubricating oil sump level increasing in main and auxiliary engines, and how can water or fuel oil enter the sump?"
+    "q": "What are the reasons for the lubricating oil sump level increasing in main and auxiliary engines, and how can water or fuel oil enter the sump?",
+    "a": "An increasing sump level indicates contamination by either fresh/seawater or fuel oil. Cooling water enters through cracked cylinder liners, perished liner O-rings, cracked cylinder heads, or leaking lube oil cooler tubes (when idle), turning the oil milky/emulsified; fuel oil enters auxiliary engine sumps through leaking fuel injection pump plunger barrels, cracked fuel injector bodies, or leaking internal high-pressure fuel jumper pipes, thinning the oil and lowering its flash point."
   },
   {
     "s": 4,
-    "q": "What causes an increase in scavenge space temperature in an auxiliary engine?"
+    "q": "What causes an increase in scavenge space temperature in an auxiliary engine?",
+    "a": "High charge/scavenge air temperature in a 4-stroke auxiliary engine is caused by fouling on the air or water side of the charge air cooler, low cooling water flow or high LT water temperature, air-lock in the air cooler, or turbocharger surging/fouling raising compressor discharge temperature."
   },
   {
     "s": 4,
-    "q": "What type of pump is used as an auxiliary engine lubricating oil pump?"
+    "q": "What type of pump is used as an auxiliary engine lubricating oil pump?",
+    "a": "Auxiliary engines use an engine-driven positive-displacement external gear pump (or gerotor/screw pump) mounted at the free end and driven by the crankshaft gear train, fitted with an internal spring-loaded pressure-regulating relief valve, alongside an electrically driven pre-lubrication gear pump."
   },
   {
     "s": 4,
-    "q": "How do you temporarily stop a leak at a seawater line elbow joint without isolating the line or removing the joint?"
+    "q": "How do you temporarily stop a leak at a seawater line elbow joint without isolating the line or removing the joint?",
+    "a": "Clean and wire-brush the leaking flange/elbow area to bare metal, apply a fast-curing underwater/wet-surface two-part metal repair epoxy putty pressed firmly into the leak gap, and wrap tightly with water-activated fiberglass resin pipe-repair bandage (such as Belzona or Syntho-Glass), securing with a Jubilee clip/metal band until permanent repair at the next port."
   },
   {
     "s": 4,
-    "q": "How can you check auxiliary engine bearing clearance without opening the crankcase doors?"
+    "q": "How can you check auxiliary engine bearing clearance without opening the crankcase doors?",
+    "a": "On an auxiliary engine, approximate bottom-end/main bearing wear can be checked externally by removing the top cylinder head cover/rocker assembly (or accessing through a top inspection plug) and mounting a dial indicator on the cylinder liner flange touching the piston crown at BDC/TDC, then using a hydraulic jack or bar from below/top to lift the piston and connecting rod assembly vertically to measure total vertical bearing play."
   },
   {
     "s": 4,
-    "q": "How do you detect if an auxiliary engine cylinder liner is cracked or leaking jacket cooling water, and how do you remove a liner in an auxiliary engine?"
+    "q": "How do you detect if an auxiliary engine cylinder liner is cracked or leaking jacket cooling water, and how do you remove a liner in an auxiliary engine?",
+    "a": "With the engine stopped, indicator cocks open, and crankcase doors removed, keep the jacket cooling water circulating pump running (or pressurize the jacket system with air/water) and inspect the underside of the liner and crankcase for water droplets; also check for air bubbles in the expansion tank while running. To remove an AE liner: remove the cylinder head, drain jacket water, pull the piston and connecting rod, fit a hydraulic or screw-type liner puller bridging the top stud face and bottom liner skirt, and extract the liner straight upward."
   },
   {
     "s": 4,
-    "q": "List the parts of a mechanical seal, and what causes a mechanical seal to leak even after proper assembly?"
+    "q": "List the parts of a mechanical seal, and what causes a mechanical seal to leak even after proper assembly?",
+    "a": "A mechanical seal consists of a stationary seat ring (carbon or silicon carbide) with static O-ring, a rotating seal face (tungsten/silicon carbide) with secondary elastomer bellows/O-ring, a spring (or wave spring), retainer collar, and drive pins/grub screws. It can still leak after assembly if the pump was run dry (cracking/scoring the precision lapped faces), shaft runout/bearing play exceeds limits, spring compression working length was set incorrectly, dirt/grit entered between the faces, or an O-ring pinched during installation."
   },
   {
     "s": 4,
-    "q": "If a new copper O-ring is unavailable during an emergency, can you reuse the old one, and how do you anneal it?"
+    "q": "If a new copper O-ring is unavailable during an emergency, can you reuse the old one, and how do you anneal it?",
+    "a": "Yes, in an emergency, an old undamaged copper sealing washer can be reused after annealing to restore its softness and malleability. Heat the copper ring evenly with an oxy-acetylene or propane torch until it glows dull cherry-red (~500–600°C), then immediately quench it in cold water (unlike steel, quenching copper makes it soft) and polish both faces flat on fine emery paper."
   },
   {
     "s": 4,
-    "q": "What is the step-by-step procedure for starting a centrifugal pump, and what are the reasons if a centrifugal, bilge, or sludge pump fails to take suction or develop discharge pressure?"
+    "q": "What is the step-by-step procedure for starting a centrifugal pump, and what are the reasons if a centrifugal, bilge, or sludge pump fails to take suction or develop discharge pressure?",
+    "a": "To start: check pump/motor bearing oil levels, rotate shaft freely by hand, open suction valve fully, open air vent cock until liquid flows out (priming), close vent, start motor with discharge valve cracked slightly open, and slowly open discharge valve once pressure builds. Failure to take suction or build pressure is caused by air-lock/incomplete priming, air leak through suction pipe gaskets or mechanical seal, choked suction strainer, excessive suction lift/cavitation, worn wear rings, or reverse motor rotation."
   },
   {
     "s": 4,
-    "q": "What are the reasons for high jacket cooling water temperature in one unit of the main engine?"
+    "q": "What are the reasons for high jacket cooling water temperature in one unit of the main engine?",
+    "a": "High jacket cooling water outlet temperature on a single unit is caused by a partially closed/throttled unit outlet valve, air-lock in that cylinder's cooling jacket, heavy scale/sludge fouling in the cylinder cover/liner cooling passages, exhaust gas blow-by into the jacket through a cracked liner/head, or thermal overloading of that cylinder due to a faulty fuel injector."
   },
   {
     "s": 4,
-    "q": "What are the reasons for high salinity (excessive salt content) or low fresh water production in a Fresh Water Generator?"
+    "q": "What are the reasons for high salinity (excessive salt content) or low fresh water production in a Fresh Water Generator?",
+    "a": "High salinity (>10 ppm) occurs due to seawater priming/carryover into the condenser caused by excessive feed rate, low vacuum/boiling violently, a damaged/clogged demister pad, leaking condenser titanium plate gaskets, or a faulty salinometer cell. Low fresh water production is caused by low jacket water inlet temperature/flow, scale deposits on evaporator plates, low vacuum (air leaks at shell gaskets or weak ejector pump), or high seawater cooling temperature."
   },
   {
     "s": 4,
-    "q": "How do you overhaul a Main Air Compressor valve plate, how do you verify valve operation, and how do you improve compressor performance?"
+    "q": "How do you overhaul a Main Air Compressor valve plate, how do you verify valve operation, and how do you improve compressor performance?",
+    "a": "Dismantle the concentric suction and delivery valve assemblies, clean carbon deposits, lap the valve seat and disc plates on a flat lapping plate with fine paste, replace worn valve springs and lift limiters, and verify leak-tightness using kerosene/diesel (no seepage past closed plates) and correct valve lift with feeler gauges. During operation, proper valve action is confirmed by normal interstage pressure and discharge temperature (hot suction pipe indicates leaking suction valve; hot discharge pipe with slow filling indicates leaking delivery valve), and performance is maintained by keeping intake air filters clean, maintaining bumping clearance, and blowing down intercoolers regularly."
   },
   {
     "s": 4,
-    "q": "What are the reasons for crankcase pressurization and lubricating oil emulsification in a main air compressor?"
+    "q": "What are the reasons for crankcase pressurization and lubricating oil emulsification in a main air compressor?",
+    "a": "Compressor crankcase pressurization is caused by combustion/compressed air blow-by past worn piston rings, a scored cylinder liner, a blocked crankcase breather vent, or—on trunk-piston compressors—a leaking gudgeon pin end-cap O-ring allowing high-pressure air straight into the crankcase. Lube oil emulsification (milky oil) occurs when condensed moisture from humid intake air leaks past worn piston rings into the crankcase, especially if the compressor runs short cycles without reaching normal operating temperature."
   },
   {
     "s": 4,
-    "q": "How is lubricating oil charged into a refrigeration compressor, and how do you detect air or icing in a refrigeration system?"
+    "q": "How is lubricating oil charged into a refrigeration compressor, and how do you detect air or icing in a refrigeration system?",
+    "a": "Using a dedicated hand oil pump connected to the compressor crankcase oil charging valve, purge air from the charging hose with a crack of refrigerant pressure, then pump approved POE/mineral refrigeration oil in while the compressor is running (or evacuated) until the crankcase sight glass reaches mid-level. Non-condensable air in the system causes abnormally high condenser pressure, high discharge temperature, and bubbles in the liquid sight glass (purged from the top of the condenser), whereas moisture causes icing/choking at the TXV orifice, indicated by sudden suction pressure drop and frost on the valve body."
   },
   {
     "s": 4,
-    "q": "Why would the fish room temperature fail to drop while the meat room temperature drops normally?"
+    "q": "Why would the fish room temperature fail to drop while the meat room temperature drops normally?",
+    "a": "Since the fish room operates at a lower temperature (-20°C to -22°C) than the meat room (-15°C to -18°C), if the meat room cools normally while the fish room stays warm, the fault is isolated to the fish room branch—specifically a faulty fish room liquid-line solenoid valve, choked TXV strainer/bulb losing charge, heavily iced-up fish room evaporator coils (defrost heater failure), faulty evaporator fan, or leaking fish room door rubber gasket."
   },
   {
     "s": 4,
-    "q": "How do you manage a refrigeration system if a reefer compressor is underperforming?"
+    "q": "How do you manage a refrigeration system if a reefer compressor is underperforming?",
+    "a": "Immediately start the standby refrigeration compressor (or cross-connect the A/C compressor if designed for emergency provision backup), minimize cold-room door openings, and stagger room cooling by manually closing solenoids on warmer vegetable/dairy rooms temporarily so full cooling capacity prioritizes the sub-zero meat and fish rooms while overhauling the faulty compressor's suction/discharge reed valves or piston rings."
   },
   {
     "s": 4,
-    "q": "What precision measuring tools are used in the engine room besides Vernier calipers, micrometers, depth gauges, and feeler gauges?"
+    "q": "What precision measuring tools are used in the engine room besides Vernier calipers, micrometers, depth gauges, and feeler gauges?",
+    "a": "Other essential engine room precision instruments include dial test indicators (DTI), bore gauges (cylinder gauge), crankshaft deflection gauges, poker gauges (stern tube weardown), telescopic gauges, thread pitch gauges, radius gauges, optical tachometers, stroboscopes, infrared pyrometers, ultrasonic thickness gauges, and durometers (rubber hardness testers)."
   },
   {
     "s": 4,
-    "q": "How do you check the emergency bilge suction valve?"
+    "q": "How do you check the emergency bilge suction valve?",
+    "a": "The emergency bilge suction (bilge injection) valve is a non-return screw-down valve connected directly to the largest seawater pump (usually main SW cooling pump) with an extended spindle easily accessible above the floor plates and clearly marked with a notice plate. Check monthly that the valve spindle operates freely without seizing, verify the non-return disc seats properly, and confirm the handwheel is sealed/wired in the closed position for immediate emergency use."
   },
   {
     "s": 4,
-    "q": "What is a Pilgrim nut, and how does it work?"
+    "q": "What is a Pilgrim nut, and how does it work?",
+    "a": "A Pilgrim nut is a hydraulically operated threaded nut used to force a keyless propeller hub onto a tapered tailshaft with a predetermined axial push-up load. High-pressure grease (~400–600 bar) is pumped into an internal nitrile rubber tyre inside the nut, pushing a steel loading ring against the propeller boss to achieve the exact frictional interference grip; to remove the propeller, the Pilgrim nut is reversed with a withdrawal plate and studs."
   },
   {
     "s": 4,
-    "q": "Explain Condition-Based Maintenance (CBM) onboard ships."
+    "q": "Explain Condition-Based Maintenance (CBM) onboard ships.",
+    "a": "Condition-Based Maintenance (CBM) schedules machinery overhauls based on actual measured equipment health rather than fixed running-hour intervals. It uses non-intrusive diagnostic tools—such as vibration spectrum analysis on pumps/turbochargers, regular laboratory lube oil analysis (wear metals, viscosity, TBN), thermography on switchboards, and cylinder pressure/scavenge port inspections—to prevent unnecessary dismantling and catch defects before breakdown."
   },
   {
     "s": 4,
-    "q": "What are the Boiler Saturday routines?"
+    "q": "What are the Boiler Saturday routines?",
+    "a": "Boiler Saturday routines are weekly safety and operational checks including testing water level gauge glasses by blowing them down, testing the high/low water level alarms and extra-low water level burner trip, testing flame failure trip, checking the emergency stop and fuel quick-closing valves, testing boiler water chemistry, and verifying soot-blower and safety valve easing gear freedom."
   },
   {
     "s": 4,
-    "q": "How do you troubleshoot and manage faulty boiler automatic controllers (feed water, combustion, and water level controllers)?"
+    "q": "How do you troubleshoot and manage faulty boiler automatic controllers (feed water, combustion, and water level controllers)?",
+    "a": "If an automatic controller fails, immediately switch the affected loop to manual control from the local/ECR panel to stabilize boiler operation—manually regulating the feed water control/bypass valve to hold normal drum water level, or manually adjusting the burner firing rate and air damper while monitoring steam pressure and funnel smoke. Then isolate and troubleshoot the faulty sensor (dirty level probe/float chamber, choked impulse line), I/P converter, or actuator before returning to auto."
   },
   {
     "s": 4,
-    "q": "How do you check V-belt deflection?"
+    "q": "How do you check V-belt deflection?",
+    "a": "Isolate the motor power, measure the center-to-center span length between the driving and driven pulleys, and press firmly at the midpoint of the belt span with a spring tension gauge (or thumb force of ~3–5 kg). Proper belt deflection should be approximately 1.5 mm to 2.0 mm per 100 mm of span length (roughly 10–15 mm total on typical fans/compressors); adjust motor slide rails if slack and replace matched belt sets together."
   },
   {
     "s": 4,
-    "q": "What is the purpose of a clamping ring in a stern tube, and how many seals are fitted in a stern tube sealing arrangement?"
+    "q": "What is the purpose of a clamping ring in a stern tube, and how many seals are fitted in a stern tube sealing arrangement?",
+    "a": "A clamping ring (distance/spacer ring) secures the rubber lip seal rings evenly inside the aft and forward stern tube seal housings without distorting their sealing lips. A standard oil-lubricated Simplex stern tube sealing arrangement has 3 or 4 aft lip seals (preventing seawater ingress and stern tube oil leakage into the sea) and 2 forward lip seals (preventing stern tube lube oil from leaking into the engine room bilges)."
   },
   {
     "s": 4,
-    "q": "What is the function of main engine tie rods, how are they tested, and what is the hydraulic tightening procedure for tie rods and cylinder heads?"
+    "q": "What is the function of main engine tie rods, how are they tested, and what is the hydraulic tightening procedure for tie rods and cylinder heads?",
+    "a": "Long vertical steel tie rods pass from the bedplate through the A-frame/frame box to the top of the cylinder block, holding all cast-iron engine structure components in continuous compression so they never experience tensile fatigue stresses during combustion firing. Tie rods are inspected by Magnetic Particle/Ultrasonic NDT during major overhauls. For hydraulic tightening, clean threads, mount hydraulic jacks on opposite pairs of tie rods or cylinder head studs, pressurize evenly to the maker's specified bar pressure to stretch the stud elastically, run down the circular nut with a tommy bar until snug, and release hydraulic pressure."
   },
   {
     "s": 4,
-    "q": "What actions do you take if the engine crankcase lubricating oil is contaminated?"
+    "q": "What actions do you take if the engine crankcase lubricating oil is contaminated?",
+    "a": "If crankcase lube oil is contaminated with water, fuel oil, or metal debris, stop the engine if contamination is severe (low flash point <180°C or heavy water emulsification), locate and rectify the source (leaking cooler, cracked liner/O-ring, or fuel pump leak), and run the lube oil purifier continuously at slow throughput (~80–85°C) to remove water and sludge. If viscosity or flash point cannot be restored within Class/maker limits, drain the sump completely, clean the crankcase/sump, and recharge with fresh system oil."
   },
   {
     "s": 4,
-    "q": "If one generator unit is taking more load/developing more power than other parallel generators, what could be the reasons?"
+    "q": "If one generator unit is taking more load/developing more power than other parallel generators, what could be the reasons?",
+    "a": "In parallel AC operation, active load (kW) sharing is controlled solely by the prime mover governors; if one generator takes disproportionate kW load, its governor speed-droop setting is too stiff (smaller droop % than the other machine) or its speed setpoint potentiometer is drifted higher. Conversely, if it is taking excessive reactive current (kVAR) while kW is balanced, its Automatic Voltage Regulator (AVR) voltage droop compensation or terminal voltage setpoint is misadjusted."
   }
-]
-
+  ]

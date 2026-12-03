@@ -2029,11 +2029,11 @@
     "q": "Checks while starting and stopping Air Conditioning (A/C) plant",
     "a": "Starting: Check compressor oil level, turn on crankcase heater prior to start to boil off liquid refrigerant, verify seawater cooling flow to condenser, open compressor discharge valve (never start with discharge shut), and check suction filter and expansion valve. Stopping: Pump down system by closing liquid line king valve at receiver outlet, allow compressor to draw down pressure and trip on LP cutout, then shut electrical power and secure seawater cooling."
   },
-  {
+    {
     "s": 4,
     "q": "What is MROL?",
-    "a": "MROL stands for Marine Residual Oil Lubricant (or Medium-Speed Marine Residual Fuel Oil Lubricant; in STCW syllabus context, Maintenance and Repair at the Operational Level)."
-  },
+    "a": "In the DG Shipping / STCW MEO Class IV examination syllabus, MROL stands for Maintenance and Repair at the Operational Level (Function 6). It covers practical engine room maintenance, machinery overhauls, clearances, watchkeeping routines, welding, and workshop practices."
+    },
   {
     "s": 4,
     "q": "How is cylinder liner calibration carried out, and where is wear highest?",
